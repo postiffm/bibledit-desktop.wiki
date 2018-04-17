@@ -45,9 +45,9 @@ Code development on Bibledit is a ministry of Fellowship Bible Church led by Pas
 
 Help in developing Bibledit is welcome.
 
-Do you like writing good documentation? Your help is welcome to maintain the helpfiles of Bibledit.
-You know how useful packages are? Making packages could be the thing you would like to help with.
-Are you good at testing? Your feedback is welcome and suggestions for new features too.
+* Do you like writing good documentation? Your help is welcome to maintain the helpfiles of Bibledit.
+* You know how useful packages are? Making packages could be the thing you would like to help with.
+* Are you good at testing? Your feedback is welcome and suggestions for new features too.
 
 ## History of Bibledit-Desktop
 
