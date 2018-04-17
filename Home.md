@@ -5,8 +5,8 @@ Bibledit-Desktop is a program that aims to help Bible translation be faster and 
 Bibledit was designed for a purpose: To honor to God by making it easier to give people get access to the Word of God so they can be saved (Romans 10:17).
 
 ## Features
-Native USFM text editor, several can be opened at once
-Project notes editor
+* Native USFM text editor, several can be opened at once
+* Project notes editor
 Chapter and book outline view
 Resizable and moveable windows
 Easy application of styles
