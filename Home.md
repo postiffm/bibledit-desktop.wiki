@@ -27,7 +27,7 @@ Bibledit was designed for a purpose: To honor to God by making it easier to give
 * We discuss Bibledit and the Desktop variation of the software on http://groups.google.com/d/forum/bibledit-general.
 * Email subscriptions are possible. Mail the forum through bibledit-general@googlegroups.com.
 * The archives from October 2013 and back of the previous mailing list are still available.
-* Feature requests can be submitted at Github.. Bibledit formerly used http://savannah.nongnu.org/tasks/?group=bibledit.
+* Feature requests can be submitted at Github. Bibledit formerly used http://savannah.nongnu.org/tasks/?group=bibledit.
 * Bugs can be submitted through Github.
 * Read more about code development or troubleshooting.
 * There is also the bibledit-development mailing list. There you can subscribe, unsubscribe, view archives, etc. To subscribe to this list by email, send email to bibledit-development-request@nongnu.org, with the word "subscribe" in the subject line or the body of the mail. To unsubscribe send "unsubscribe" to the same address. To post a message to all the list members, write to bibledit-development@nongnu.org.
