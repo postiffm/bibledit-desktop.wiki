@@ -2,6 +2,8 @@ Also called accelerators, these give quick access to certain functions.
 
 * Ctrl-T: Tile windows.
 
+* F2 - Place cursor in "Jump to" entry box for quick navigation to Bible passage you type in.
+
 * Ctrl-X: Cut to clipboard.
 
 * Ctrl-C: Copy to clipboard.
