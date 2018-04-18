@@ -1,4 +1,4 @@
-We have not built Bibledit-Desktop on Mac in years. But these notes may be helpful
+We have not built Bibledit-Desktop on Mac in years. But these notes may be helpful.
 
 Collection of notes useful for trouble-shooting Bibledit-Gtk on Mac OS X.
 * To update macports; sudo port selfupdate
