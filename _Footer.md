@@ -1,0 +1,1 @@
+Visit the web page for Bibledit-Desktop at [bibledit-desktop.org](www.bibledit-desktop.org)
