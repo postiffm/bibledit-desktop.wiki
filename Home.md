@@ -1,6 +1,6 @@
 # Welcome to the bibledit-desktop wiki!
 
-Bibledit-Desktop is a program that aims to help Bible translation be faster and more accurate. It is a full-featured application for doing Bible translation on the desktop (or laptop). It does not require a constant Internet connection to run properly.
+Bibledit-Desktop (formerly bibledit-gtk) is a program that aims to help Bible translation be faster and more accurate. It is a full-featured application for doing Bible translation on the desktop (or laptop). It does not require a constant Internet connection to run properly.
 
 Bibledit was designed for a purpose: To honor to God by making it easier to give people get access to the Word of God so they can be saved (Romans 10:17).
 
