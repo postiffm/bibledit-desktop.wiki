@@ -72,4 +72,4 @@ Also called accelerators, these give quick access to certain functions.
 
 * Ctrl-]: When editing a note, it decreases the indentation.
 
-* + or - or Left-Arrow or Right-Arrow: When in a tree, to expand or collapse items.
+* \+ or - or Left-Arrow or Right-Arrow: When in a tree, to expand or collapse items.
