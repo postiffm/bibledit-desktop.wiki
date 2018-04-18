@@ -1,1 +1,1 @@
-Visit the web page for Bibledit-Desktop at [bibledit-desktop.org](https://www.bibledit-desktop.org)
+Visit the web page for Bibledit-Desktop at [bibleditdesktop.org](https://www.bibleditdesktop.org)
