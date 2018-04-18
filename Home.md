@@ -16,6 +16,8 @@ Bibledit was designed for a purpose: To honor to God by making it easier to give
 * Backup and restore
 * Import and export
 * Resources display
+* Cross reference database
+* Greek and English Bibles for reference while translating
 * Spelling check
 * Simple or more advanced interface
 * Merge projects.
