@@ -60,3 +60,5 @@ After that God gave sufficient energy to work on the project in the spare time. 
 This continued until 2013 when Teus began to work on other branches of the Bibledit project, namely bibledit-cloud with all of its clients.
 
 Matt Postiff picked up developing around 2015 to support Bibles International who was using the software to to do some of their translations. He began by fixing the Windows build environment using msys2, and fixing bugs that were basically due to bit rot. More feature requests began to come in from the user community, and here we are!
+
+Around 2017, we abandoned the old name "bibledit-gtk" in favor of "bibledit-desktop."
