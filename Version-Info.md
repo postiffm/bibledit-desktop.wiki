@@ -132,6 +132,48 @@ Menu entry for inserting a footnote, and one for inserting a cross reference.Cle
 
 * Next-generation Bible text editor replaces the current one. Expect perfect undo and redo operations, and other goodies. 
 
+# 3.1 
+
+22 March 2008
+
+* Git sets user.email and user.name for on the XO machine.
+
+* Some regressions were fixed here and there.
+
+* The Cancel button works again in the various progress windows.
+
+* Git was chosen as the sole means of collaboration. Other means have been removed because of the effort needed to maintain them.
+
+* Git remote updates are always done.
+
+* Alt-R is the new shortcut key for menu Preferences, as Alt-P is in use on the XO machine to go to the previous activity.
+
+* If a project is renamed, the project notes for this project also get the new name, and the old project no longer remains there with one book, but instead disappears completely from the radar.
+
+* A bug was fixed where at times it asked to delete an "empty chapter", a chapter that was not in the book.
+
+* Bug "footnote pasting causes long delay" was fixed.
+
+* More than one text editor can be displayed simultaneously.
+
+* A wiki was added to the bibledit site.
+
+* Offers to restart after a change in the layout of the screen.
+
+* Compiles on Ubuntu Dapper.
+
+* Merges chapters from an "edited" project into a "main" project.
+
+* Some regressions were fixed.
+
+* If a project is copied to another one, that other one switches its remote repository off.
+
+* Scripting was removed.
+
+* Runs again on the Macintosh.
+
+* Installs and runs on the Asus Eee PC, and makes a menu entry. 
+
 # 1.9
 
 8 August 2006.
@@ -484,6 +526,70 @@ Menu entry for inserting a footnote, and one for inserting a cross reference.Cle
 
 * Both the online help and http://bibledit.sourceforge.net got a facelift. 
 
+# 1.1
+
+2 November 2005
+
+* Bugs have been fixed.
+
+* Documentation has been released under the GPL instead of GFDL.
+
+* USFM 2.03 information has been included with the package.
+
+* Startup and shutdown splashscreens give percentage ready.
+
+* Progress shows better during formatting documents.
+
+* Various improvements in the graphical user interface.
+
+* Searching can now also add any results to the existing references.
+
+* Some values and settings are stored permanently, and others only during one session of bibledit.
+
+* The search functions will not work unless something to look for has been entered.
+
+* The Change Log is now on the site and in the online help.
+
+* The Search Special functions have been expanded with many more options to find text.
+
+* Words entered in search dialogs, and other dialogs, automatically complete based on previously entered values.
+
+* All comboboxes have been updated to the newest version.
+
+* Ctrl+G, to go to another reference, has been expanded with aided entry of the reference to go to.
+
+* Bibledit can follow the same reference as BibleTime shows. Needs BibleTime version 1.5.2 or higher.
+
+* Bibledit now utilizes project scripturechecks, see the Check menu.
+
+* A versification system can be set in Properties, and is used in the Scripture checks.
+
+* Keyboard shortcuts have been added for going to previous/next reference in history.
+
+* "Find" and "Find special" are no longer separate, but in one and the same dialog.
+
+* Solved a race condition in bi-directional exchange of references between Bibledit and BibleTime.
+
+* Bibledit can search in BibleTime modules. Needs BibleTime version 1.5.2 or higher.
+
+* Some checks were implemented: Chapters and Verses, Count Markers, Validate Markers.
+
+* The checks got a book-selection and options dialog.
+
+* Shutting down Bibledit immediately after opening a freshly created project could take more than five minutes because Bibledit was indexing that project. Shutdown is now faster because indexing will be postponed to the next time Bibledit starts.
+
+* Creating a new note while a note is being edited no longer discards the current note that is being edited.
+
+* Any reference in the reference area can be hidden for the future, so that it won't show up again.
+
+* Keyboard shortcuts were added to the book selection dialog, to make selection easier for people who prefer the keyboard rather than the mouse.
+
+* It is now able to print books which have the first chapter marker missing.
+
+* Bibledit now deals a bit more careful with BibleTime so that BibleTime does no longer crash when it is restarted
+
+* Creating templates for books is done much faster. 
+
 # 1.0
 
 * Stylesheet is only used where it ought to be used: in printing functions.
@@ -569,3 +675,59 @@ Menu entry for inserting a footnote, and one for inserting a cross reference.Cle
 * Other programs, like BibleWorks and BibleTime can be synchronized manually as well.
 
 * A splash screen shows up when shutting down bibledit. 
+
+# 0.9
+
+* Added printing to pdf.
+
+* Unified Format Markers are now truly dependent on the stylesheet, and bibledit has no knowledge of its own of any markers.
+
+* Removed printing to html.
+
+* Added option to print changes only, not the whole project.
+
+* Package installer tests for valid sqlite3 libraries. 
+
+# 0.8
+
+1 June 2005.
+
+* Bug fix release.
+
+# 0.7
+
+31 May 2005.
+
+* Translation Notes Editor added.
+
+# 0.6
+
+24 March 2005.
+
+* Improved functionality.
+
+# 0.5
+
+18 February 2005.
+
+* Improved functionality. 
+
+# 0.4 
+
+15 December 2004.
+
+* Improved searching. 
+
+# 0.3
+
+5 October 2004
+
+* UTF-8 capabilities. 
+
+# 0.2
+
+* Editing capabilities and synchronization. 
+
+# 0.1
+
+Initial release
