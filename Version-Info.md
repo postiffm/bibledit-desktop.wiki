@@ -561,6 +561,34 @@ Menu entry for inserting a footnote, and one for inserting a cross reference.Cle
 
 * A resource converter was build for the new resource system, and the previous converter was removed. 
 
+# 2.9
+
+* Subversion was dropped. The new content manager is git.
+
+* Some bugs were fixed.
+
+* An option was added to not automatically synchronize the local data with the git repository, but only after manual review.
+
+* Improvements in exporting to sword.
+
+* Some fatal bugs in the usfm to xsl-fo converter prompted a rewrite for greater robustness.
+
+* Pasting text into footnotes was improved.
+
+* If a project is closed while other ones are still opening, bibledit no longer crashes.
+
+* Some bugs in the formatted editor were resolved, and some improvements were made.
+
+* Highlighting of words searched for take a long time in long verses. Measures have been taken so that Bibledit remains responsive during that time.
+
+* A regression in copy, paste and undo was fixed.
+
+* The user can insert a soft-hyphen character to manually control where words break in the printout.
+
+* The status of the project can be set at the verse level.
+
+* Produces a project status report. 
+
 # 2.8
 
 26 October 2007.
@@ -612,6 +640,36 @@ Menu entry for inserting a footnote, and one for inserting a cross reference.Cle
 * Clicking on a notecaller focuses the appropriate note or text.
 
 * Properly handles non-standard note styles. 
+
+# 2.7
+
+23 July 2007.
+
+* The number of features in the user interface can be set.
+
+* The layout of the project notes selection and display dialog was optimized.
+
+* Several bugs and feature requests were attended to.
+
+* Two checks for references were added.
+
+* Depends on libgtkhtml-3.8.
+
+* Supports tables in the printout.
+
+* License was changed to GPL version 3.
+
+* Improved support for right-to-left scripts.
+
+* Exports to Abiword.
+
+* The various styles show in OpenOffice's interface.
+
+* Remembers the position of the notes entry window.
+
+* Replaces text upon printing and export.
+
+* Can display OT places quoted in the NT. 
 
 # 2.6
 
@@ -668,6 +726,32 @@ Menu entry for inserting a footnote, and one for inserting a cross reference.Cle
 * Displays the outline of the book.
 
 * Can display only the summary of the Bible notes. 
+
+# 2.4
+
+24 February 2007.
+
+* The height of the window for Bible notes can be set as a percentage of the editor's height.
+
+* If there are no Bible notes, there will be no window for it, so giving more space to the Text area.
+
+* Support for editing or viewing multiple projects at the same time.
+
+* A verse-synchronized Bibledit Resource Viewer was added, for viewing resources like commentaries and so on.
+
+* The Resource Viewer views files imported from the Online Bible.
+
+* The Resource Viewer views imported USFM files.
+
+* The Resource Viewer views certain files imported from Translator's Workplace.
+
+* If the user changes the size of the Bible notes area, then this change will stay, and is stored per project.
+
+* Both columns of the dialog for printing a portion scroll together, making selecting a portion easier.
+
+* Some errors while running bibledit on Mac OS X were fixed.
+
+* Fonts can be set independently for each project and for the project notes. 
 
 # 2.3
 
@@ -784,6 +868,62 @@ Menu entry for inserting a footnote, and one for inserting a cross reference.Cle
 * Localized names of the books are now used.
 
 * A major++ internal rewrite was done to clear up dust, make things faster, and allow for future expansion. Any bugs as a result of this, not yet hunted down and killed, are licensed to you under the GPL. 
+
+# 2.0
+
+4 September 2006.
+
+* When entering Bible notes, the user can set the size of the content entry.
+
+* When pressing "New" while entering Bible notes, the current layout of the dialog is preserved instead of zeroed.
+
+* When a Bible note is erased, it will be taken out completely.
+
+* When scrolling through the Text Area, the cursor tries to stay at 30% of the screen height, near the top.
+
+* Some improvements were made in the user interface, and several minor bugs were fixed.
+
+* The user can transfer all text of a project into the project notes.
+
+* A bug was fixed in cases that a footnote contained a new line.
+
+* Supports 3 extra books: Front Matter, Back Matter, Other Material.
+
+* Import dialog tells the user when a book could not be imported because it is already in the project.
+
+* When unknown books are imported, like ones with \id XXA, XXB, etc., then the dialog asks to assign a name to these books.
+
+* Basic support for printing pictures.
+
+* Support for the \pb (page break) marker.
+
+* Stylesheets were updated.
+
+* Gives progress information during replace operations.
+
+* Bibledit's new icon shows a Bible, and a sun rising over a dark world.
+
+* Bibledit can sort the project notes so that the ones with the most relevant references are nearest the cursor in the notes area.
+
+* The \c line cannot be edited, so nobody can fiddle with it.
+
+* Tools are available to edit the chapter number or insert a new one.
+
+* Does not print the chapter number in books that have only one chapter.
+
+* It can print the chapter number at the first verse and then does not print verse number one.
+
+* Supports elastics for vertical outlining of text.
+
+* Bibledit got its own freshly rewritten tiny web server.
+
+* Tracks the usage count of the markers and sorts them on this count in the recently used category, the one used mostly first.
+
+* Description of the styles in the Styles Area was updated, to reflect whether the closing marker is absent, optional or obligatory.
+
+* When comparing projects, and printing the changes only, the references with changes are loaded in the References Area.
+
+* Exports a project to OpenDocument. 
 
 # 1.9
 
