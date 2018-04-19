@@ -247,11 +247,11 @@ The @tag can only occur on RHS. It is typically used to implement reordering.
 
 A couple of notes on the use of regular expressions and context constraints:
 
-    Repeat counts or optionality may be applied to parenthesized groups as well as to individual items.
-    It is meaningless to specify context on the replacement side of a unidirectional rule; contextual constraints apply to the matching process on the input side of the conversion.
-    The special â€˜#â€™ code is only meaningful as the first item in the pre-context or the last item in the post-context; in effect, there is an â€œend of textâ€ pseudo-character before the first real character of input, and one after the last, which can only match this code.
-    A negated item is still a â€œconcreteâ€ item that matches a real character in the input or the â€œend of textâ€ pseudo-character.
-    No repeatable item can ever match more than 15 times; unlike standard regular expressions, the star and plus operators have a fixed upper bound. In principle, a repeatable element within a repeatable group will permit a higher total number of repetitions.
+* Repeat counts or optionality may be applied to parenthesized groups as well as to individual items.
+* It is meaningless to specify context on the replacement side of a unidirectional rule; contextual constraints apply to the matching process on the input side of the conversion.
+* The special â€˜#â€™ code is only meaningful as the first item in the pre-context or the last item in the post-context; in effect, there is an â€œend of textâ€ pseudo-character before the first real character of input, and one after the last, which can only match this code.
+* A negated item is still a â€œconcreteâ€ item that matches a real character in the input or the â€œend of textâ€ pseudo-character.
+* No repeatable item can ever match more than 15 times; unlike standard regular expressions, the star and plus operators have a fixed upper bound. In principle, a repeatable element within a repeatable group will permit a higher total number of repetitions.
 
 Rules are tested from the most to the least specific, where a longer rule (counting the length of context as well as the actual match string) is considered more specific than a shorter one. If there are two equally long rules that could match at a particular place in the input, the first one listed in the mapping description file will be used.
 
