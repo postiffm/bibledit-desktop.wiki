@@ -226,6 +226,48 @@ Menu entry for inserting a footnote, and one for inserting a cross reference.Cle
 
 * Bibledit's project configuration is accessible through the commandline too. 
 
+# 1.6
+
+1 April 2006
+
+* Uses Bibledit Windows Outpost 1.3 instead of Bibledit Windows Companion.
+
+* Similar consecutive messages for Bibledit Windows Outpost are only logged once. Same thing for BibleTime messages.
+
+* Sends references to BART.
+
+* Automatically starts Bibledit Windows Outpost.
+
+* Scripture Checks package is now integrated into the Bibledit package.
+
+* Improvements have been made in the GUI.
+
+* Copyright has been assigned to Teus Benschop instead of Free Software Foundation.
+
+* Sends words to Toolbox.
+
+* Handles the Bibledit Windows Outpost more robustly.
+
+* Startup splash screen stays on top of the Bibledit Windows Outpost also.
+
+* Online help in Bibledit for Windows works.
+
+* Checks in Bibledit for Windows, that need the internet browser, now work.
+
+* Better splash screen for Bibledit for Windows.
+
+* Export to Sword: The name of the module can be edited. The language too.
+
+* Temporary directory is now /home/joe/.bibledit_temp.
+
+* Printing on Bibledit on Windows now works.
+
+* Title got changed from "Bible Editor" to "Bibledit".
+
+* Indexes have been moved to the temporary directory.
+
+* Automatically installs XEP thus simplifying installation instructions. 
+
 # 1.4
 
 21 February 2006
@@ -252,4 +294,278 @@ Menu entry for inserting a footnote, and one for inserting a cross reference.Cle
 
 * Fixed: Bibledit blocked while printing with obsolete stylesheets.
 
-* Better handling of situations with many important USFMs on one line. 
+* Better handling of situations with many important USFMs on one line.
+
+# 1.7
+
+19 May 2006
+
+* Automatic XEP installation on Windows got fixed.
+
+* New online help and site.
+
+* Menu does not scroll away in long help pages.
+
+* The online help has search functionality.
+
+* The site has Google search functionality.
+
+* Unicode conversion uses Glib wrapper for iconv. Raw iconv caused problems on some platforms.
+
+* Import USFM uses simplified dialog.
+
+* Import USFM allows basic collaboration, and sharing Paratext's books, using symbolic links.
+
+* The system log shows which file was opened, and optionally where it links to.
+
+* Note can be assigned to "All" projects instead of to "None".
+
+* Ctrl-Clicking the references of a note loads them into the Reference Area.
+
+* In the Notes Area it can show the project a project note belongs to.
+
+* The References Area now has a Quick Reference Area too, to quickly show a reference.
+
+* Tools Area can be moved to the right or the left side of the window.
+
+* Handles cases where user's home directory has spaces in the name.
+
+* Cannot be run as user root.
+
+* After exporting a project to a Sword module, it signals BibleTime to reload the modules.
+
+* Solved a problem with IE on Windows.
+
+* Solved: opening an empty project crashed Bibledit.
+
+* Very basic scripting was introduced.
+
+* Needs Bibledit Windows Outpost 1.4.
+
+* Opens default pdf viewer and html browser on Windows.
+
+* Packages for Bibledit are available for Macintosh. Thanks, Steven.
+
+* Stylesheets are stored in databases internally for higher speed. 
+
+# 1.5
+
+22 March 2006
+
+* Fixed: In certain cases Bibledit did not generate a correct configuration file for the XEP formatter.
+
+* Deleting a stylesheet no longer deletes the current one, but asks for which stylesheet to delete.
+
+* Tests for write access to the XEP installation folder, as Bibledit needs that.
+
+* Fixed: While deleting a project it did not give the name of it. So user was not sure which project was going to be deleted.
+
+* Properly deals with language categories while exporting to SWORD.
+
+* Selecting an encoding during conversion goes faster.
+
+* Dialog for inserting footnotes, endnotes and xrefs, focuses the first content entry.
+
+* Export to SWORD now uses the osis2mod compiler.
+
+* Displays footnotes, endnotes and crossreferences as notes in BibleTime when exported to SWORD format.
+
+* Displays paragraphs, headings and titles in BibleTime when exporting to Sword format.
+
+* Runs on OLPC - One Laptop Per Child.
+
+* Automatically updates older stylesheets to stylesheets version 2.
+
+* Printing a project can put books in a custom order, can include or exclude books, and can print certain portions of any book.
+
+* A good number of bugs were fixed.
+
+* Formatted view of footnotes, endnotes and crossreferences.
+
+* Fixed: When deleting books, the index remained, which gave search results in books no longer there.
+
+* Displays bold, italics, etc., in SWORD export. 
+
+# 1.3
+
+16 January 2006
+
+* Minor bugs were fixed.
+
+* Improvements to the user interface were made.
+
+* Imports and exports Bibledit stylesheets.
+
+* Internal optimizations in the code.
+
+* Requesting next or previous verse crosses the chapter boundary, and next or previous chapter crosses the book boundary.
+
+* Handles combined verses such as 1-4 or 2b-5 or 1,3 for navigation, searching and notes.
+
+* The character inventory also gives the hexadecimal notation of a character.
+
+* Bibledit needs package fontconfig to print Unicode characters without manual labour.
+
+* Bibledit no longer supports FOP because this renderer is incapable of meeting all of Bibledit's requirements.
+
+* Bibledit no longer supports XSLFormatter because it is not likely anybody will ever pay so much for it.
+
+* Properly renders Unicode characters when printing.
+
+* Combined verses, such as 10-12a, render properly when printing the project.
+
+* The style(sheet) system has been overhauled.
+
+* Some fixes and changes in the character count check.
+
+* Improved font selection for printing with the option of using all fonts.
+
+* Acrobat Reader for Linux is supported.
+
+* During a long printing session the progress bar no longer hangs at 100 percent, but keeps moving.
+
+* A great number of refinements were introduced in the stylesheet system making it more user-friendly.
+
+* The automatic update routine for older stylesheets was removed because it caused trouble.
+
+* Progressbar takes the whole width of Bibledit.
+
+* Inserting standard text in a note erases anything that was selected at that time.
+
+* Double-clicking a style in the Styles Area, while the edit mode is on, edits the style. 
+
+# 1.2
+
+8 December 2005
+
+* Bugs have been fixed.
+
+* Check "compare usfms" has been added.
+
+* Opening a project was made more user-friendly.
+
+* Check-Markers-Validate also detects any markers not in the stylesheet of the project.
+
+* Directory /tmp/bibledit has been made world writable so that running bibledit as root for the first time does not create subsequent access problems if bibledit is ran after that as a normal user.
+
+* Minor improvements in the user interface.
+
+* Check-Characters-Inventory was added: counting characters used in a project.
+
+* A problem with autocompletion in the find functions was solved.
+
+* The system log from the previous session of Bibledit can be shown too.
+
+* Time consuming shell processes, such as in the character inventory, show a moving progress bar for better feedback.
+
+* Bibledit now runs on Mac OS X as well.
+
+* Check-Words-Capitalization was added.
+
+* A crash, when indexing text and searching text at the same time, was solved.
+
+* The basic search had gotten slow, but was brought up to speed again.
+
+* Searches can be done in the raw USFM text, or all the text, or in any of the following categories: identifiers, introductions, headings, chapter text, study notes, foot- and endnotes, crossreferences and verse text.
+
+* The helpfile was updated with information about searching, and how to report bugs are request new features.
+
+* "For scholar" was added to the notes categories.
+
+* Bibledit was updated to allow for printing on Mac OS X, using Java and FOP.
+
+* A check for repeating words was added.
+
+* A check for matching pairs of punctuation was added.
+
+* A check for unwanted patterns of characters was added.
+
+* A check for unwanted whole words was added.
+
+* Both the online help and http://bibledit.sourceforge.net got a facelift. 
+
+# 1.0
+
+* Stylesheet is only used where it ought to be used: in printing functions.
+
+* Added navigation to chapter 0, and to verse 0 in each chapter.
+
+* Added menu option to add the current reference to the references in the note.
+
+* When importing more than one book that need to be converted to Unicode, it once asks how to convert it, not for each book.
+
+* Inline text (with endmarker) was already in the stylesheet editor, but now it renders properly in the pdf output.
+
+* Added an Import button of USFM texts to the project properties dialog.
+
+* Removed globbing side effects of the four characters * ? [ and ] in searching.
+
+* Improvements in blank pages in the pdf output.
+
+* Now requires Gtk version 2.4 or higher.
+
+* Improvements in file and directory selection dialogs.
+
+* Improved Export to BibleWorks functionality.
+
+* Allow for mixed case IDs in files, for extra robustness.
+
+* Added support for interrupting time-consuming processes such as comparing, printing, exporting.
+
+* When printing references, gives message when there are none to print.
+
+* Location where bibledit stores its data can now be changed, see helpfile.
+
+* Only prints a project when the three basic styles, id, c and v, are there.
+
+* During printing a project, gives message when lines were found without a formatting marker, or with an unknown formatting marker.
+
+* During importing books the user can select which books to import.
+
+* Support has been added for XSLFormatter.
+
+* An Export Notes function has been added.
+
+* Bibledit is now able to show notes for the current project only, or for all projects.
+
+* Exports translation notes to Translation Notes Editor 6.
+
+* BibleTime version 1.5.1 or higher scrolls together with Bibledit.
+
+* Support for RenderX XEP has been added.
+
+* Deletes all selected notes, instead of one note only.
+
+* Improvements in keyboard shortcuts while editing a note.
+
+* Note categories are now editable.
+
+* Splash screen has been added at startup.
+
+* Several structural improvements in source code.
+
+* Several optimizations in user interface.
+
+* In addition to exporting all notes, a selection can now be exported too.
+
+* Stylesheet changed to xml for greater clarity and flexibility.
+
+* Selection of styles has been made clearer.
+
+* A number of bugs have been fixed.
+
+* All USFM 2.0 markers have been added to the templates, but Bibledit does not yet support all of them.
+
+* An extra package with USFM documentation can be installed and will integrate in the online help of Bibledit.
+
+* When opening a list of reference, bibledit can now highlight up to three words.
+
+* Printed text can be underlined.
+
+* Printed text can be put in small caps.
+
+* In the stylesheet, the properties italic, bold, underline and small caps can inherit their on/off status from the surrounding paragraph, or toggle it.
+
+* Other programs, like BibleWorks and BibleTime can be synchronized manually as well.
+
+* A splash screen shows up when shutting down bibledit. 
