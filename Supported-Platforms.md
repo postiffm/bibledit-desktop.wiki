@@ -1,5 +1,6 @@
 * Windows 7 and higher (on top of msys2 libraries)
 * Linux, particularly Ubuntu variants like 17.10
+* Other Linux distributions have been supported in the past, including Fedora and Mint, but the current developers don't focus on those in particular.
 
 # Installing on Windows
 
