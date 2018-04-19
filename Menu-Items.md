@@ -342,7 +342,11 @@ Everything can be done with either the mouse or with keyboard shortcuts.
 
 ## Edit | Revert
 
-When choosing that menu option, the dialog appears with the book and chapter selected that is now opened in the editor.
+Bibledit stores every single change that has been made in the text of the Bible.
+
+You can go back to any date in history, when the text was edited, and view how the text looked at that date, or even revert the text to that state.
+
+When you choose this menu option, the dialog appears with the book and chapter selected that is now opened in the editor.
 
 Bibledit displays all the dates and times that a changes was made in that chapter.
 
