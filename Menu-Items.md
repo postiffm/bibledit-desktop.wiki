@@ -150,7 +150,7 @@ After deleting a collection of keyterms, the change reflects in Bibledit after r
 
 When all collections have been deleted, then Bibledit reverts to using the standard set of keyterms that came with the program. 
 
-##  File | Import
+#  File | Import
 
 The Import Assistant can import a variety of data into Bibledit. The various options are described below.
 
@@ -247,6 +247,84 @@ If you have messed up the keyterms by importing garbage, the collection that was
 Any keyterms that have been added become available after Bibledit has been restarted.
 
 Any errors can be sent to the Bibledit bug trackers, apart from errors in the database provided by Key Terms in Biblical Hebrew project. 
+
+# File | Export
+
+## Introduction
+
+You can export the data from Bibledit. All export is done from the Export Assistant. See menu File / Export. You can export a Bible, or the References, or a Stylesheet, among other things.
+
+## Export a Bible
+### Unified Standard Format Marker
+
+In case that you export everything, it will ask you to select a directory to put all the USFM files in. Bibledit will put one USFM file per book into that directory. Or if the export if compressed, all the files will be stored in a zipped archive.
+
+In case that you export only the changes, matters are slightly different. This only exports the changes since last time you did this, or since a certain date and time. This can be chosen.
+
+### BibleWorks Version Database Compiler
+
+When exporting a Bible to BibleWorks Version Database Compiler, a text file is produced that can be imported in the BibleWorks Version Database Compiler for display in BibleWorks. See the BibleWorks online help for detailed information.
+
+### Open Scripture Information Standard
+
+An attempt is made to produce a valid OSIS file. The standard transformation is the recommended one. Or if the OSIS file is going to be used for creating a Go Bible, you can produce a variant for the Go Bible Creator.
+
+### Crosswire SWORD
+
+When exporting to a SWORD module, the module is created and installed straightaway. Normally Bibledit will install the SWORD module to subdirectory .sword in the home directory, but this can be changed. Provide a name for the module and export it. After restarting the Sword enabled Bible reader, the module should be visible in the program.
+
+While creating a Sword module, some settings need to be made.
+
+Module path is the directory where a zipped module will be stored. This module is fit for immediate distribution.
+
+Exporting to SWORD produces an intermediate OSIS file, which is placed in the home directory. This file will be compiled by osis2mod, the SWORD compiler.
+
+Currently there are two methods for exporting to an OSIS file and a Sword module. There is the "Old method". This divides the text into books, chapters and verses. Then there's the "Recommended transformation". This divides the text into books, sections and paragraphs. At the moment of writing the osis2mod compiler is not capable of producing a proper Sword module out of the OSIS file created with the new method.
+
+If one method fails to produce the result that you'd like to see, try the other one.
+
+You can also export to an OSIS variant that is fit for the Go Bible Creator.
+
+### OpenDocument
+
+This will ask you where to save the file, and then does the export. The file can be opened in the various wordprocessors that support OpenDocument, such as AbiWord, KWord, OpenOffice, etc. The main purpose of this export is to be able to transfer the formatted text into other applications. For that reason several style settings, like two columns, are unsupported.
+
+It makes use of a template. This template is a simple document in OpenDocument format. Under normal circumstances this template is stored at /usr/share/bibledit-gtk/template.odt. If you really like to change the OpenDocument export, you can modify the template.
+
+### Go Bible
+
+This will create a Go Bible. It runs on a cell phone. You need to have a working Java runtime environment. This can be installed through your distribution's software installation mechanism.
+## References
+
+You can export all the references that are now in the References Area. This saves them to a file on disk, one references per line.
+
+## Stylesheet
+
+You can export the stylesheet. The one that displays will be exported.
+
+## Notes
+
+You can export the notes and save them to file in a format that is easily readable.
+
+## Keyterms
+
+The keyterms can be exported to a web page. The collection of keyterms that the window for checking keyterms shows will be exported. 
+
+# File | Print
+
+This dialog is for printing a project.
+
+## Basic operation
+
+Press button OK to let Bibledit generate a .pdf file with the project data.
+
+## Options
+
+It is possible to print only a part of the project. The dialog shows whether the full project will be printed or only part of it. It does that at the "Portion:" label. Press button "Change" to change which portion will be printed.
+
+Press "Options" to show more options.
+
+Option "Write the references in the notes in full". This option scans the text to be printed in the footnotes, the endnotes, and the crossreferences. If it finds any references to verses of the Bible, it will include these with the text. For example if there is a crossreference that says "Acts 10.5; 1 Joh. 1:5", then it will include the full text of these verses in that crossreference. This can be useful for checking purposes, whether the crossreferences are correct. 
 
 # Edit
 
