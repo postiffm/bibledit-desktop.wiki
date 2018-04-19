@@ -7,6 +7,52 @@ The TECkit language is built around simple mapping rules where a Unicode charact
 
 The TECkit package, as used in Bibledit, is applied to text processing operations entirely dealing with Unicode data.
 
+# Installing TECkit
+
+TECkit is a toolkit to help in converting character sets and scripts. Without TECkit Bibledit works fine, and with TECkit it gets extra capabilities to convert texts through scripts.
+
+To install TECkit, follow the below steps.
+
+Download the newest source package from the TECkit downloads page. At the time of writing the package was available at http://scripts.sil.org/svn-view/teckit/TAGS/TECkit_2_5_1.tar.gz, but as updates become available this may change.
+
+Move the package to the home directory
+
+Open a terminal.
+
+In the terminal, to verify the package is there, type
+
+ls
+
+To unpack TECkit type
+
+tar zxf TECkit_x_x_x.tar.gz
+
+The x_x_x above represents a version number.
+
+To enter the newly created directory, type
+
+cd TECkit_*
+
+To configure the package, type
+
+sh configure --prefix=/usr
+
+Watch many messages, but no errors.
+
+To compile the package, type
+
+make
+
+Watch many messages, but no errors.
+
+To install the package type
+
+sudo make install
+
+and provide the password. Watch many messages, but no errors.
+
+TECkit should be installed now and is ready for use. 
+
 # File structure and conventions
 
 A TECkit description file is strictly line-oriented; every statement is confined to a single logical line. To allow long rules to be broken across several lines, for easier editing, TECkit interprets a final backslash (\) as a â€œcontinuation characterâ€; however, only quite complex mappings are likely to need rules that cannot readily be expressed in a single source line.
