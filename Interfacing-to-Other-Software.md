@@ -52,6 +52,45 @@ sudo make install
 
 An icon will have been installed in Applications / Office / Bibledit-BibleTime. Click the icon to start the program. Alternatively it can be started from the terminal by typing "bibledit-bibletime". 
 
+# Sword Module
+
+## Introduction
+
+Bibledit can create a Sword module out of the USFM code.
+
+Various settings can be made in relation to the SWORD module to be produced.
+
+Normally you can leave the settings as they are. Changes can be made, however.
+
+## Name
+
+This is the name for the module.
+
+## Description
+
+This is a short (1 line) description of the module, such as its title.
+
+### About
+
+This is a lengthier description and may include copyright, source, etc. information.
+
+## License
+
+This describes the license under which the module is being distributed.
+
+## Version
+
+This is the module's revision number of the module. Incrementing it when changes are made alerts users of the SWORD Installers to the presence of updated modules. Please start with version 1.0 and increment by 0.1 for minor updates and by larger values for more major updates such as a new text source.
+
+## Language
+
+This is the primary language code of the module. You can enter a language by hand, following certain official standards which are recognized in the Sword system.
+
+In Sword, they prefer to use ISO 639-1. These are two letter language codes. For example, the code "en" stands for "English". If a language does not exist in ISO 639-1, the ISO 639-2 standard can be used. If the language is not in that standard, IANA registered codes can be used, then Ethnologue codes (encoded as x-SIL-...), then ISO 639-3. The data for the latter is available at http://www.sil.org/iso639-3/download.asp. All the language codes could have been included in Bibledit, but to avoid bloat this was not done. The user who wishes to uses a certain language needs to look its code up on the Internet, following the standards mentioned above.
+
+## Install path
+
+This is where Bibledit will install the module. This is the place where Sword readers expect the module to be installed. 
 
 # Paratext
 
