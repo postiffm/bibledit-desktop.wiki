@@ -1,5 +1,253 @@
 # File
 
+## File | Project | New
+
+## File | Project | Open
+
+## File | Project | Delete
+
+## File | Project | Properties
+
+In this dialog you can set the properties of a project.
+
+You can change the name of the project.
+
+By default a project is editable, but you can set it non-editable. In that case the project cannot be changed or deleted.
+
+You can add or remove books.
+
+When adding books, you can either import a book from file, or add a book using an empty template.
+
+You can set the versification system of the project, and the language. If the language is set the names of the books of the Bible can assume their localized names, instead of the English names. Some of the languages may have a localization of the numerals also. If this localization is there, the numbers of the chapters and verses in the printout change, for example the 1 may become a Û±.
+
+You can set that a project depends upon another one, and that the dependency runs through a filter. This means that the text of the original project is taken, runs through a filter that changes the text, and then comes in the current project in the new form. This can be useful for creating a diglot. The filters can be managed in menu Preferences / Filters.
+
+There is also a setting for whether to check the spelling in the projects. If this option is ticked, then one or more dictionaries should be selected through the "Dictionaries" button. 
+
+### Dictionaries
+
+This dialog is accessed through menu File | Project | Properties, then button Dictionaries.
+
+The dialog lists the dictionaries that are used for checking the spelling of the text of the project.
+
+### Connecting
+
+Press button "Connect" to connect to a dictionary and add it to the list.
+
+There are various types of dictionaries that can be added.
+
+- "Project <project name> Shared Dictionary. This dictionary belongs to a project. It is called "shared", because if collaboration is used, the dictionary is shared with other workstations.
+
+- Dictionaries that have two-letter names, such as "en", "he", "en_ZW", and so forth. These are dictionaries that are installed on your system. Bibledit does not know what these abbreviations mean. Some of them can be guessed. It depends entirely on which dictionaries you have installed on your system.
+
+- "Global Dictionary". This is one global dictionary provided by Bibledit.
+
+### Disconnecting
+
+To disconnect a dictionary, select it, and press the Disconnect button.
+
+If a dictionary is "disconnected", it remains on disk. This dictionary is no longer used to check the text of the project.
+
+### Editing
+
+Some dictionaries can be edited, and others cannot. If a dictionary can be edited, then the "Edit" button is sensitive. If this button is clicked, all the words in the dictionary become visible. These can be edited, and if Ok is pressed, these are saved to disk.
+
+### Order
+
+If spelling of text is to be checked, Bibledit consults all the dictionaries that are in the list. It starts from the top one, and works to the bottom, in order to find the word. If you wish to use another order, you can drag a dictionary to another position.
+
+### System dictionaries
+
+Bibledit accesses the dictionaries through Enchant. Enchant supports a variety of spelling check programs. It supports Aspell, Hspell, Ispell, MySpell, and so forth. Any dictionaries installed on your system for these spelling checkers will become available to Bibledit through Enchant. For example, if Dutch spelling checking is desired using Aspell, then a package like with a name like "aspell-nl" should be installed. Once done, this language is available. 
+
+### Edit Dictionary
+
+This dialog is accessible through menu File | Project | Properties, button Dictionaries, button Edit.
+
+In this dialog the user can edit the contents of an editable dictionary.
+
+Text can be added to this dialog, or removed.
+
+Button "Sort, remove duplicates" does what it says, it sorts all the words in the order that the dictionary engine would order them, and it removes any duplicates.
+
+The user can import words from another dictionary, or export them to another dictionary.
+
+The user also can import from a file, or export to a file.
+
+Whenever an import is done, the result is sorted and duplicates are removed.
+
+The user can count the words in the dictionary. 
+
+## File | Project | Copy to
+
+## File | Project | Compare with
+
+## File | Project | Changes
+
+The assistant for viewing changes in a project. It can show you the changes that have been made in the project.
+
+1. You can view the changes since your last review.
+
+2. You can view the changes made a date and time to be chosen by you.
+
+3. You can view the changes that have been made between two dates and times to be chosen by you.
+
+After pressing Apply, some processing will be done and then the changes will be presented to you.
+
+Note. If a change is made in the text, and the changes are requested straight after that, the change may not have been recorded yet. In that case wait a short while and do it again. 
+
+## File | Project | Merge
+
+## File | Project | Send/Receive
+
+This sends and receives your Bibles. It works when you have enabled collaboration for one or more Bibles. Normally the collaboration system send and receives the changes made in Bibles. It does that at intervals as set up by the user. When choosing "Send / receive" through the menu, sending and receiving Bibles is done immediately, regardless of the interval that was specified by the user. 
+
+## File | Styles | Stylesheet | New
+
+Give the name of the stylesheet that will be created, opened, and attached to the project.
+
+Depending on the type of stylesheet that was selected, more or less styles will be contained in this new stylesheet.
+
+A basic stylesheet contains only a handful of styles, and the full stylesheet contains them all. 
+
+By editing the stylesheet of a project, the number of supported markers can be extended. Completely new markers can be added too, but this is not recommended. It is recommended to stick to the USFM standard. A style can be edited by opening a stylesheet, then switching the Edit mode on, and then editing that style. 
+
+## File | Backup
+
+A variety of data can be backed up through this assistant.
+
+### Bible
+
+When backing up up a Bible, normally the Bible now focused in the editor will be backed up. You can choose another one.
+
+### Notes
+
+When backing up Notes, all the available notes will be backed up.
+
+### Resource
+
+When backing up a Resource, normally the Resource now focused will be backed up. You can choose another one.
+
+### Everything
+
+This backs up really everything Bibledit knows about.
+
+Depending on the amount of data that you have , it may take a good while to create this backup.
+
+This type of backup is recommended for safekeeping all your data, and when you'd like to transfer all your data from one computer to the other.
+
+If Bibledit starts, and notices that it has no data, it will ask for a complete backup. A complete backup is one that was made with the "Everything" option. 
+
+## File | Restore
+
+The Restore Assistant allows you to restore a Bible, or the Notes, of Everything. When restoring everything, the data will be available after restarting Bibledit. More information is available with the Backup Assistant, as Restore and Backup complement each other. 
+
+# File | Keyterms | Delete
+
+Keyterms can be deleted from Bibledit's database.
+
+After deleting a collection of keyterms, the change reflects in Bibledit after restart.
+
+When all collections have been deleted, then Bibledit reverts to using the standard set of keyterms that came with the program. 
+
+##  File | Import
+
+The Import Assistant can import a variety of data into Bibledit. The various options are described below.
+
+### Import a Bible
+
+Bibledit can import existing Biblical text. It imports various formats of the texts. These formats are described below.
+
+### Bible - Unified Standard Format Markers
+
+Bibledit can import USFM text.
+
+If it says that a file is not in Unicode, it is recommended to open this file in gedit, and then save it in UTF-8 format. The program "gedit" is an editor that comes with Linux. Other editors will work well too.
+
+### Bible - BibleWorks Exported Database
+
+Bibledit can import text that has been exported from BibleWorks. This is how to do it: In BibleWorks choose Tools - Export Database. Export the Bible of your choice to a file and save it in Text format. Then do the Import in Bibledit.
+
+### Bible - Online Bible Text
+
+Data from the Online Bible can be imported. Bibledit contacts the Online Bible and retrieves data from it.
+
+To get this to work, it is important to ensure that the Online Bible and Bibledit share their reference. If this works, it means that Bibledit can contact the Online Bible.
+
+The Import Assistant has an option to import data from the Online Bible. After you choose this option, the Assistant will check that it can contact the Online Bible. If this is the case, the next step is to choose which Bible of the Online Bible to import. After that the import starts.
+
+Import will take a very long time due to how the interface has been built.
+
+You can cancel the import at any time. Whatever has been imported will be preserved. When continuing with the import next time, whatever has been imported already will not be imported again. That saves time.
+
+### Bible - Raw Text
+
+Importing raw text involves manual labour. The following steps would be required:
+
+1. View the USFM code. This can be done through menu View / USFM code, or keyboard accelerator Ctrl-\ (Control-Backslash).
+
+2. Switch on the USFM checker. See menu Check / USFM. This opens a new window.
+
+3. Paste some good text in the editor.
+
+4. Press button "Discover markup", and see how it goes.
+
+If the markup is not discovered properly, you will need to enter the USFM codes by hand. The essential ones are \c, \p, \s and \v.
+
+Keep doing this for each chapter of text you'd like to import.
+
+At the end of all, when all text has been imported into a book, chapter 0 needs to be set as well, else without that Bibledit won't work well with the imported text. Setting chapter 0 is usually done by simply applying the "c" marker in the editor, choosing chapter 0, and pressing OK.
+
+Note. At any stage in the text import process, the user can filter the text. Select the filter to apply, then click button "Filter text". Filters can be created through menu Preferences | Filters.
+
+Note. There is an option "Verses are at line start". if this one is ticked, when discovering the markup, the engine only considers verses that are at the start of the line.
+
+Note. In some raw text footnotes or cross references are included in the text. See the following example, where one would like to import the following raw text:
+
+"5 Don't forget what happened to those people that the Lord rescued from Egypt. Some of them did not have faith, and he later destroyed them. Ex 12.51; Nu 14.29,30. 6 You also know about the angels who didn't do their work and left their proper places. God chained them with everlasting chains and is now keeping them in dark pits until the great day of judgment."
+
+There is a cross reference in 5: Ex 12.51; Nu 14.29,30.
+
+To import this raw text properly, you need to tick the option that the verse numbers are at the start of the line. Then recognize the text by clicking on the button. It will now have recognized only verse 5. You need to put a new line before verse 6, and manually add the \v before it. The switch to formatted view, and cut the cross reference to the clipboard. Then insert a new cross reference, and paste that text into the dialog.
+
+The same technique can be used for footnotes or endnotes.
+
+### Import References
+
+This gives information about how to get a list of references into Bibledit, into the References Window.
+
+### Import a Stylesheet
+
+This imports a stylesheet.
+
+### Import Notes
+
+This imports project notes.
+
+### Import Keyterms
+
+This allows you to import keyterms. 
+
+The file that will be imported has to adhere to certain standards. The various files with keyterms that come with Bibledit show what the format of the textfiles should be.
+
+There are several different types of textfiles than can be imported.
+
+1. There is the Standard textfile. Samples of this type of file are in the bibledit distribution or are installed in, normally, /usr/share/bibledit-gtk. These files start with "keyterms" and have the "txt" extension. Looking for files like "keyterms*txt" will give them.
+
+2. There is the OTKEY.DB file. A file with that name comes with the bibledit distribution.
+
+3. There is the KTREF.DB file. A file with that name comes with the bibledit distribution.
+
+4. There is the data produced by the "Key Terms in Biblical Hebrew" project. This is supported too. It is included with bibledit as KTBH.pbu. If an update is available, you can import it through the Import function. At KTBH they would be very grateful if they could get some user feedback on our data. The KTBH project is still formally under review, and valuable user feedback is needed.
+
+The keyterms will be imported into a collection. This should be a new collection, one that does not yet exist.
+
+If you have messed up the keyterms by importing garbage, the collection that was imported can be deleted again.
+
+Any keyterms that have been added become available after Bibledit has been restarted.
+
+Any errors can be sent to the Bibledit bug trackers, apart from errors in the database provided by Key Terms in Biblical Hebrew project. 
+
 # Edit
 
 # View
@@ -235,6 +483,52 @@ Note also that any text before the first colon (:) is considered to be the actua
 
 # Preferences
 
+## Preferences | Filters
+
+### General
+
+It creates, edits and deletes filters.
+
+Creating a new filter is simple. Just press button "New", type a name for the filter, choose the type of the filter, and press OK.
+
+Deleting an existing filter is simple too. Select the filter, then press "Delete".
+
+Editing a filter is another simple matter. Select the filter, and type the rules in the Rules window. More about the rules later on.
+
+A filter can be tried out. Press the "Try" button to do that. The text at the left of the button is passed through the filter, and then becomes visible at the right side. Any errors show up there too. The text at the left of the button can be changed to anything.
+
+### Rules
+
+Depending on the type of the filter, there are various programs that run the rules.
+
+### Sed rules
+
+The program "sed" is used for operating the filter. Sed is a Stream EDitor. It takes the input text, passes it through one or more rules, and then outputs it, modifying it on the fly. The modifications are done according to the rules that have been given.
+
+More help about creating rules is in the sed rules reference, and in the regular expressions reference. A wealth of information about sed, and the rules to write, is available at sed.sourceforge.net.
+
+### TECkit mapping
+
+The TECkit package is used for running the filter. TECkit is a toolkit for conversion of data to Unicode. Bibledit uses it only for converting Unicode to Unicode. The package takes the input text, passes it through a set of mapping rules, and then outputs it, modifying it on the fly.
+
+More help about creating the mapping rules is in the TECkit mapping rules reference. More information is available from SIL through the computing index, or more specifically at the TECkit home page.
+
+### Free script
+
+A free script is used for running the filter. A free script means any script that you can give and that will run in the shell. Here is an example of a very basic script, one that really doesn't filter at all, it only shows how to write a script:
+
+cat inputfile > outputfile
+
+Bibledit searches for a text "inputfile", and replaces that with the input data. It also searches for text "outputfile", and replaces that with the output data. The script then is passed to the shell, and runs there. The output data is then read again and used.
+
+The above script just takes the input file and copies that to the output file.
+
+Any custom script that you made will do here, in any language. The only thing that is important is that the texts "inputfile" and "outputfile" are there. And of course that the script does something sensible.
+
+### Notes
+
+While the USFM text is ran through the filter, an attempt is made that the USFM codes themselves will not be changed. To protect these codes from being changed, the codes are temporally changed into numbers. The assumption here is that the user will not write filters that change numbers. After filtering the numbers are changed back to the original USFM codes again. This process is transparent to the user, that is, the user does not notice that it happens. This process will work well only if the filters don't change the numbers. 
+
 # Help
 
 ## Contents
@@ -377,3 +671,39 @@ The USFM can be imported into a Bibledit project. From the Bibledit project reso
 ### Data from TW/folio
 
 There is a transcript of a conversation between two people how they managed to create a resource out of data exported from TW/folio. This transcript is given in full and might help you gain understanding in how to create the same or a similar resource. 
+
+## Resource Converter
+
+Bibledit provides a tool that makes a web page fit as a Resource.
+
+The tool will add the appropriate anchors at the appropriate locations in that web page.
+
+Various buttons and settings will enable the user to write the right anchors at the right places. These are described below.
+
+### Resource type
+
+Press the "Type" button to select what type of resource conversion is to be done.
+
+### Open file
+
+Pressing button "Open" allows the user to open a file for conversion.
+
+### View file
+
+Viewing the file is important in order to find out what type of web page it is and how the anchors should be placed. If the "View" button is pressed, the web page opens in a web browser. Modern web browsers also allow the user to view the source of the page. This comes in helpful because the resource converter works with the raw text.
+
+### Chapter detection
+
+To allow the resource converter to find the places where a chapter starts, a mechanism has been provided that takes a chapter pattern to look for. If that particular pattern is found, the resource converter will place the anchor there. Here is an example of a chapter starting in raw html code:
+
+<p class=MsoNormal style='margin-bottom:0mm;margin-bottom:.0001pt;text-indent:tyle='font-size:12.0pt;font-family:"Times New Roman","serif";mso-fareast-font-family:"Times New Roman"'>II. </span></b><spanstyle='font-size:12.0pt;font-family:"Times New Roman","serif";mso-fareast-font-family:"Times New Roman"'>Thus the heavens and the earth were finished, and &#65279 ... and so on.
+
+This raw html code gives the beginning of chapter two of the book of Genesis. It can be seen in this raw code that chapter two can be found by looking for ">II. <". Chapter three would be found as ">III. <". And so on. It can be seen that the prefix is ">", that the chapter uses Roman numerals, and that the suffix is ". <". So then, if these values are entered in the chapter detection pattern, things will work out fine.
+
+### Verse detection
+
+The verse detection works similar to the chapter detection system described above.
+
+### Writing anchors
+
+If the "Write" button is pressed, then any old anchors ever added by Bibledit will be removed from the file that was opened, new anchors will be written using the chapter and verse detection mechanisms, and the file will be written to disk. 
