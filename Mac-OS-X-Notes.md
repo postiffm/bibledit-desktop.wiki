@@ -1,5 +1,7 @@
 We have not built Bibledit-Desktop on Mac in years. But these notes may be helpful.
 
+When installing packages through MacPorts, it downloads a lot of sources. All of these are places somewhere within /opt/local/var/macports/distfiles. Good to know this in case you want to preserve these sources.
+
 Collection of notes useful for trouble-shooting Bibledit-Gtk on Mac OS X.
 * To update macports; sudo port selfupdate
 * Macports installs bibledit-gtk in /opt/local/bin/bibledit-gtk
