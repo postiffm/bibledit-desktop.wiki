@@ -388,6 +388,118 @@ Once you are satisfied that the change is going to be the one that you want, the
 
 See Project Notes for more information.
 
+#  Collaboration
+
+## Introduction
+
+With Bibledit several users can work on one Bible at the same time.
+
+The users collaborate through the network or a USB drive.
+
+Once everything has been set up, the user needs to Send/Receive the data, and the rest goes automatic. The user does not notice the mechanics of the collaboration, it all happens under the hood.
+
+There is a variety of methods for collaboration. The user who will set it all up needs to have sufficient knowledge of information technology.
+
+Bibledit stores all data locally. When collaboration is enabled, it also connects to a central repository. Through that repository the data gets shared between the users.
+
+Under the hood, Bibledit uses Git for collaboration. Git is a content manager. The user does not notice that Git is used. He does not operate it. Bibledit does it all for him. The only thing that the user notices is that the changes introduced by the other users appear on his screen too.
+
+There is a variety of repositories that can be used. Each of them has it own use, advantages and disadvantages. First of all there is the repository that resides on a file system. A USB flash drive can be used in this case. This flash drive can be physically moved from one user to the other, and so on, updating each user, and getting updated by each user. Secondly there is the repository that resides on the network. For internal networks a simple open network repository can be used. Whosoever knows where the repository resides can write to it. For public networks such as the internet a secure network repository would be recommended. This type of repository is locked down. Only those who have the keys to such a repository, or a username and password, can write to it.  
+
+## Setup
+
+The central part to collaboration is the repository. The system administrator will have set the repository up, will have initialized it, and issued its URL. If the repository is a secure one, set up the secure shell keys to access it.
+
+The repository is now ready for use. It remains to add users who make use of this repository and share their data through it.
+
+In this tutorial it will be user Jim. In Bibledit, Jim opens the project he wishes to share with others, or he creates a new project. He goes to menu Preferences / Remote repository. and sets everything up. Jim can now work on Bibledit as before, and his data will be automatically updated in the repository.
+
+### 2. Repository Setup
+The repository is the heart or the central part of the collaboration system. In this tutorial you will learn how to set up a repository.
+
+There are several types of repositories. See the introduction. Each of them will be described separately in this tutorial.
+
+Depending on what system you use, you can either set up a USB flash drive, or set up an open network repository, or a secure network repository. 
+
+## Collaborating
+
+Now we come to the purpose of everything, which is working together on one project.
+
+This collaboration is very simple: Just work on your data as you did before. At times when you´d like to share your work with others, or when you'd like to see work done by others, choose menu File / Project / Send-Receive. Bibledit cares for everything, and everything will be updated and shared automatically.
+
+## Safety
+
+Suppose that two or more people collaborate on one project. One of them is a bad typist. He makes many errors. The bad typist has the potential the harm or destroy the project's data. If he makes serious mistakes in his own data, then the collaboration mechanism will propage his mistakes to the other members of the team. This is not a desirable situation.
+
+Bibledit has a solution for this situation. You can use two mechanisms of Bibledit simultaneously.
+
+1. Collaboration through the network or the USB stick.
+
+2. Merging changes.
+
+This is how to do it:
+
+1. The experienced person has project "master" that has the master copy of the Bible. Collaboration of the master project is switched off so that no changes can enter that project by mistake.
+
+2. The experienced person has project "messy" that initially is a copy of the master project. Collaboration is switched on.
+
+3. The unexperienced typist has project "messy" too, with collaboration switched on.
+
+4. The unexperienced typist makes changes in project "messy", and through collaboration these changes go into project "messy" of the experienced typist too. This all goes automatic.
+
+5. Once in a while the experienced person goes to the Merge tool. He opens project "master" and project "messy", reviews the changes as proposed in project "messy", makes any edits he likes, takes out any mistakes he does not like, and then finally merges the changes from "messy" into "master". This is done chapter by chapter. Once the merge is done, project "master" and "messy" are identical again in that particular chapter.
+
+6. Any changes entered or not entered propagate to the unexperienced typist again through the collaboration. If the unexperienced typist made a big mess in a certain chapter, through the collaboration this mess is cleared up again on his computer.
+
+## Notes
+
+- The collaboration system can conveniently be used for automatic backup.
+
+- Collaboration of two projects on the same computer is possible if those projects have the same ancestor, that is, one is created by importing all the Biblebooks exported of the other one. This can be helpful for demo purposes and to test and learn to use this tool if only one computer is available.
+
+- Sending and receiving the data of your Bible will happen automatically at intervals. Bibledit will receive any changes from the repository, and then send its own changes to that repository. To manually send and receive your Bible, use menu File / Send / receive.
+
+- Using collaboration with merging data has advantages in the following situation: Think of the situation that a bad typist is out in the bush, and comes to town with his stick, and has little time for the master person to merge while he waits. So just plugging in he stick, a quick automatic merge, and away he goes again. Then if the master person has some time in the days or weeks following, he can then carefully go through the messy project, and merge it with the master project, taking his time for it, and doing an accurate job.
+
+- There is not much need to maintain the git repository since Bibledit does run maintenance on it at regular times. But if you really like to compress the repository well, you can run "git gc --aggressive" in the repository. Note that Bibledit already runs "git gc" at regular times.
+
+- If two or more users were to work on the same chapter at the same time, this would pose a problem for Bibledit. This type of collaboration is not supported. People should work on different chapters, or on the same chapters, but not simultaneously. Then the merging of the changes will work well.
+
+##  4. Conflict resolution
+###Introduction
+
+Under normal circumstances, the users collaborate in one project. They send and receive their changes regularly. At times it may occur that two users make changes in the same chapter of text, or in the same project notes. After doing Send/Receive, a conflict may arise. Bibledit-Desktop does not know which of the two edits to take, either the edit of the first user or the edit of the second user. This is called a conflict. For Bible text, Bibledit-Desktop tries to resolve this conflict automatically, keeping one edit, and throwing away the other. But for project notes, this does not always work. Manual intervention is required to resolve this conflict.The rest of this page describes how to notice that a conflict has occurred in a project note, and how to manually resolve it.
+
+###Symptoms
+The first symptom of a conflict is that the users get the impression that the collaboration system has stopped to work properly. The users make their edits. But these edits and changes do not propagate to the other users.
+
+If a conflict is suspected, then it is good to find out about it, whether this is indeed the case. A simple way of finding out is this:
+
+1. Shut down Bibledit, and start it again. This clears the system log.
+2. Send and receive the project notes. Do this through menu File / Project notes / Send-Receive.
+3. View the system log to see whether a conflict has occurred. Do this through menu Help / System log.
+
+If there is a conflict, then the log shows something along those lines:
+```
+Auto-merging 78294313CONFLICT (content): Merge conflict in 78294313
+Automatic merge failed; fix conflicts and then commit the result.
+```
+The log shows that there is a conflict. Notice the number: 78294313. This is the number of the project note that has the conflict.
+
+### Resolution
+There are several ways to resolve the conflict. A simple one is described below. It just throws away the edits that one user made, and takes the edits that the other users made. In other words, it takes the version that is already on the server, in the remote repository.The user who has the conflict does the following:Opens a terminal, and types the following series of commands, one by one, and presses Enter after each command:
+```
+cd
+cd .bibledit
+cd notes
+cd data
+git checkout --theirs 78294313
+```
+Notice that the number of the note that has the conflict is 78294313. This only works in this example. Your note number will be different. The note number was found above.
+
+Close the terminal.
+
+Start doing the sending and receiving in Bibledit-Desktop as usual. Collaboration should work again. You may view the system log, as described above, to ascertain that everything works well again. 
 
 # Bibledit for Windows Tutorial
 
