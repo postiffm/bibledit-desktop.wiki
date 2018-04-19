@@ -132,6 +132,367 @@ Menu entry for inserting a footnote, and one for inserting a cross reference.Cle
 
 * Next-generation Bible text editor replaces the current one. Expect perfect undo and redo operations, and other goodies. 
 
+# 3.9
+
+6 October 2009
+
+* A couple of bugs were fixed, one of them related to importing raw text.
+
+* The KJV Bible from the Sword project was made part of Bibledit.
+
+* The keyterms per verse and their renderings show again. The system was extended.
+
+* The window that shows the keyterms in a verse has clickable keyterms and Strong's numbers.
+
+* The references window has been redone. It now looks and feels like a web page.
+
+* The translator can display a window with related verses.
+
+* The related verses window shows the keyterms in the verse.
+
+* The related verses window shows the Strong's numbers in the verse and where these occur elsewhere in the Bible.
+
+* The related verses window shows the parallel passages in the Old and New Testament.
+
+* The references window shows the verse text of the active editor, and of the King James Bible.
+
+* The management of hidden references is now done from the references window itself.
+
+* The Quick References area was removed and its functionality was integrated into the References Window.
+
+* The buttons for go-back and go-forward got a history menu.
+
+* An Import Assistant was added replacing all the separate import routines.
+
+* The import of the kosher Yemenite Hebrew text produced by Mechon Mamre was moved to the Maintenance dialog.
+
+* Requires program "chmsee" for viewing .chm help files.
+
+* Works with BibleWorks 8, with older versions, and probably with newer ones too.
+
+* The Bibledit Windows Outpost code has been released under the GPL, and the compiled Windows executable is included with the package.
+
+* A couple of bugs in relation with the GoBibleCreator were fixed.
+
+* Honours the book selection during search or during replace.
+
+* The Bibledit Windows Outpost no longer shows on startup.
+
+* The search limits were fixed for search and for replace.
+
+* Can send references to the Online Bible.
+
+* Can receive the current reference from BibleWorks, and from Paratext and applications that can exchange references with it, and from the Online Bible.
+
+* Requires libdbus-glib-1-dev.
+
+* Can send verse references to Xiphos.
+
+* Can send verse references to and receive them from BibleTime.
+
+* Dialogs that are too tall for a small screen are automatically scaled to fit.
+
+* The "Verses" window has been removed. Its functionality is available much better in Xiphos, BibleTime, the Online Bible, and BibleWorks.
+
+* Dan created an autobuilder for windows builds, see http://buildbot.biblesint.org/waterfall. 
+
+
+# 3.8
+
+11 July 2009
+
+* New undo engine.
+
+* The text editor got a redo function.
+
+* For faster navigation, it can remember the most recent verse per chapter, and most recent chapter per book.
+
+* A sample Resource was added.
+
+* Depends on libwebkit-1.0 for better display of web pages.
+
+* Drops libcurl dependency.
+
+* Easier Resource editor.
+
+* Snapshots were introduced speeding up Revert, Changes, Merge, and Backup.
+
+* On shutdown, the number of snapshots is trimmed based on their age.
+
+* The local git repository is used solely for collaboration.
+
+* A menu entry was added for sending and receiving Bibles to and from the remote repository.
+
+* A backup assistant provides various sorts of backups.
+
+* A restore assistant helps with restoring backups.
+
+* Simplified selection of Bibles for inclusion in the Parallel Bible.
+
+* A bunch of bugs was fixed.
+
+* One central Export Assistant handles all exports.
+
+* An OSIS file can be created in the variant that is fit for the Go Bible Creator.
+
+* It can create a Go Bible for use on a cell phone.
+
+* A Resource can have a variable home page that depends on the book now opened in the Editor.
+
+* Can backup and restore Resources.
+
+* Minor improvements here and there.
+
+* The scrolling position of the merge window sticks even during edits.
+
+* Communication with BibleTime over dcop was disabled. New system not yet implemented.
+
+* The temporal directory was moved back to where it belongs, in /tmp/bibledit.
+
+* When exporting books in USFM format, the user can select the desired books. And the files are now numbered.
+
+* Bulk spelling check.
+
+* Export of keyterms and their renderings.
+
+* An improved system for checking keyterms. 
+
+# 3.7
+
+15 April 2009
+
+* When the mouse glides over the Check menu, the References Window no longer opens unexpectedly.
+
+* A serious security hole was fixed.
+
+* Windows can either be attached or detached. Setting in Preferences.
+
+* By default windows are attached.
+
+* A new USFM to OSIS converter was written.
+
+* Some help was added for selecting the language for a Sword module.
+
+* Once a month the local git repository will be cleaned up, pruned and repacked for better performance and less disk usage.
+
+* The Shona language was added for the book names and their abbreviations.
+
+* A remote repository setup assistant replaced the git setup dialog. Remote repository needs to be setup again by the user, because some may cease to work.
+
+* The user can ask Bibledit to go to the next or to the previous spelling mistake.
+
+* The merge window shows the differences between the two projects at the character level.
+
+* Updated revert dialog: Less clutter, and changes show at the character level.
+
+* Any comparison function that outputs pdf compares at the character level.
+
+* The on-screen changes viewer shows the number of modifications.
+
+* The stylesheets are stored in xml format, no longer in a sqlite database.
+
+* A comment can be added when backing up.
+
+* The name of the person who created a backup is included with the backup itself.
+
+* The selected books in menu Check / Passages is limited to the relevant ones only.
+
+* The references produced by menu Check / Passages come in the references area as well.
+
+* Improvement in raw text recognition on import.
+
+* Better alignment of the verses in the Check / Passages web page output.
+
+* About a dozen of bugs were fixed.
+
+* The text area assumes the full size of the window when all other areas are empty. 
+
+# 3.6
+
+30 January 2009
+
+* Documentation was updated.
+
+* Project note categories can be reordered.
+
+* Can import text files from compressed archives.
+
+* Bugs and compiler warnings were fixed.
+
+* Windows more reliably restore their positions from the previous session.
+
+* Imports books from the Online Bible.
+
+* Improvements in layout of right-to-left scripts.
+
+* A file with numeral localizations can be used to convert chapter and verse numbers to their localized forms.
+
+* Text loads faster in the editor.
+
+* Can show the verses of other projects in a separate window.
+
+* All windows are now truly separate, with more natural focusing behaviour.
+
+* Huge speed improvement while merging.
+
+* Can view changes made within the project between two dates.
+
+* Footnotes, endnotes, crossreferences are no longer removed when comparing texts.
+
+* The text editor can be switched to plain USFM view mode.
+
+* Redo works in plain USFM view mode.
+
+* There is a setting for whether notes should be disregarded when comparing.
+
+* Importing raw text has an option to only consider the first number in a paragraph as a verse number.
+
+* When comparing data for printing, the bold property is switched off, so that the bold of the addition appears visibly.
+
+* The user can no longer opt for running more than one instance of bibledit.
+
+* Importing raw text now happens inside the plain USFM editor.
+
+* When merging two projects, and copying everything from the master project to the edited project, it only copies chapters if they differ.
+
+* The USFM code and digits are coloured in the plain USFM editor.
+
+* When checking USFM, the endmarkers for footnote and crossreference markup are optional.
+
+* When the references window is hidden, and a find operation is done, the window presents itself.
+
+* The logfile can be copied to clipboard, even if new messages keep streaming in.
+
+* The layout of right-to-left text was improved.
+
+* Bug fix in the navigation.
+
+* The keyboard accelerator for viewing USFM code was changed to Ctrl-\, because the Ctrl-U it had before clashed with the Ctrl-U for underline in the notes editor.
+
+* The name of the focused project appears in the menu window. 
+
+# 3.5
+
+13 December 2008.
+
+* Can view the keyterms that occur in a verse, and their localizations.
+
+* The editors, the project notes, and all tools including the resources have been moved to independent and detached windows, which can freely move over the screen.
+
+* Bugs were fixed. 
+
+# 3.4
+
+29 September 2008
+
+* If the remote git repository is on a USB drive, and is not available, then it does not keep retrying.
+
+* Another stab was given to the problem that the window becomes wide, hopefully this time fatal.
+
+* Status information is properly shared within the collaborating team, project shared dictionaries too.
+
+* A couple of regressions were fixed.
+
+* The Ctrl-Z accelerator for Undo was fixed.
+
+* The verse tracker was improved.
+
+* Formatted project notes editor.
+
+* Spelling is checked sooner after any change in the editor.
+
+* A usfm-to-pdf formatter was added.
+
+* The non-free XEP formatter was removed.
+
+* A couple of improvements were made to the collaboration setup process. 
+
+# 3.3
+
+18 June 2008
+
+* Expanded dictionary editor.
+
+* Can print a book with each verse starting a new paragraph.
+
+* Styles in OpenOffice have the marker prefixed to the name, e.g. "v Verse number".
+
+* If multiple books are exported to OpenDocument, it asks whether to save them to multiple files.
+
+* It multiple references are selected in the reference area, then all of these are displayed in the quick reference area.
+
+* New check: Sentence structure.
+
+* Word count in editable dictionary.
+
+* A project note can be deleted by right-clicking on it.
+
+* The arrow keys can navigate between notes in the editor.
+
+* Unified print dialog at menu File / Print.
+
+* Diagnostics button in Help / System log.
+
+* Can print several ranges of verses in one go.
+
+* The date since which to view changes is initialized better.
+
+* Can import raw text.
+
+* Gecko does not behave well on Fedora Core 9, Macintosh, OLPC, etc., therefore GtkHtml3 is used instead.
+
+* Compiles on Fedora Core 9.
+
+* The resource viewer uses a html cache allowing for faster retrieval of remote data and offline browsing.
+
+* While merging changes, every change can be approved of by the user.
+
+* Improved dialog for importing raw text.
+
+* The status report uses a legend for the tasks so as to save space on paper.
+
+* The tasks of a range of books or chapters or verses can be set in the status editor.
+
+* The reference discovery mechanism was made more robust.
+
+* When a footnote or xref is clicked on, the screen scrolls to it properly rather than jumping to the very end of the screen.
+
+* A tool was introduced that can transfer all relevant project notes to the text, allowing for printing of project notes together with the text on one sheet.
+
+* The git repository is cleaned and pruned automatically once in 30 days, providing great savings in disk space.
+
+* When the cursor is on a heading or title, the verse number is taken from the following line, instead of the previous one. 
+
+# 3.2
+
+5 May 2008
+
+* One project can be set to be dependent upon another one, through a filter. Useful for making diglots.
+
+* Improved installation for the Asus Eee PC.
+
+* User can insert a variety of left and right single and double quotation marks.
+
+* The text replacement function on printing and export gets initialized with sensible values.
+
+* Support for the following USFM markers: !$, //, \ca (passes marker through), \cl, \cp, \fig (the "span" property), \pro, \w, \wh, \wg, \ndx. Support will only be there if a new stylesheet is created.
+
+* The list of words marked with \ndx can be generated automatically (it already worked for \w, \wh, \wg).
+
+* Bibledit's site was moved to http://www.nongnu.org/bibledit.
+
+* If no paragraph follows the \c marker, but a \v marker, then the editor inserts the \nb marker.
+
+* Database vacuum operations only run once in 30 days.
+
+* The filters support also TECkit and free scripts.
+
+* It can print any references in footnotes, endnotes and crossreferences in full.
+
+* A bunch of bugs in merging, resizing the window, backup and comparing were resolved.
+
+* Spelling checker.
+
 # 3.1 
 
 22 March 2008
@@ -173,6 +534,256 @@ Menu entry for inserting a footnote, and one for inserting a cross reference.Cle
 * Runs again on the Macintosh.
 
 * Installs and runs on the Asus Eee PC, and makes a menu entry. 
+
+# 3.0
+
+12 February 2008.
+
+* A bug was fixed where cross references ceased to be visibly numbered after it had reached the z for the caller.
+
+* If a footnote, endnote or crossreference is entered, the editor scrolls to the note text.
+
+* The graphical interface can be set so as to focus the references in the tools area when a cross reference is inserted.
+
+* A basic project planner was added.
+
+* The tool for mass updating notes now allows for inserting the book in the origin references of the notes.
+
+* The Resource Viewer has been integrated and it uses the Gecko engine for rendering.
+
+* Resources can be viewed in a split screen and in a tabbed view.
+
+* By default it does not use Windows Outpost.
+
+* The dependency on the dillo browser has been dropped, it now uses bibledit-help for in-dialog help.
+
+* Supports --xembed for on the XO machine.
+
+* A resource converter was build for the new resource system, and the previous converter was removed. 
+
+# 2.8
+
+26 October 2007.
+
+* Displays synoptic parallels in the NT, and parallel passages in the OT.
+
+* A few bugs were solved.
+
+* The repeating words check will not trigger a hit if these words are joined by a certain text.
+
+* Cancelling "My checks" was fixed.
+
+* Comparing projects and printing them now can select the portion to print.
+
+* The user can set the .pdf viewer that will be used.
+
+* A setting for displaying the chapter number in the running header of the left and/or right page of a printed Bible.
+
+* Markers h, h1, h2 and h3 are correctly interpreted during printing.
+
+* Book name and chapter number are at the outside margin, and the page number is at the inside margin.
+
+* A bug was fixed that added chapter 0 before the \id line.
+
+* The chapter number in the running heading was fixed in case no \c 1 marker was given.
+
+* When several projects are opened, the current verse no longer gets lost.
+
+* A bug in export to Sword was fixed.
+
+* Displaying the project notes was made faster.
+
+* Export to AbiWord was removed because AbiWord is not capable of displaying large files.
+
+* The editor now is a native USFM editor with formatted view.
+
+* Inserting a new chapter no longer goes through the menu, but by applying the \c style.
+
+* Editing the chapter number no longer is possible from the menu, but the user changes the number in the editor.
+
+* Deleting the chapter no longer is in the menu, but the user just deletes all text from the editor.
+
+* Inserting footnotes, endnotes, and crossreferences, no longer is in the menu, but the just just applies the appropriate style.
+
+* There is no unformatted view anymore. Instead the USFM code can be viewed through the menu.
+
+* Running of Bibledit on the XO machine was reviewed and updated.
+
+* Clicking on a notecaller focuses the appropriate note or text.
+
+* Properly handles non-standard note styles. 
+
+# 2.6
+
+7 June 2007.
+
+* A linking problem on Mac OS 10.4 was resolved.
+
+* Internal code for styles and stylesheets was reorganized and made faster.
+
+* The chapter no longer shows in the editable text.
+
+* The \v style is set to superscript by default.
+
+* Parsing of commandline arguments was moved to the popt library for improved stability.
+
+* Reading and writing xml was partly moved to libxml2 for better conformance and stability.
+
+* Also recognizes the colon while parsing references, e.g., it would parse "Mat. 1:1" in addition to "Mat. 1.1".
+
+* Fix to the tool for automatic insertion of origin references.
+
+* Internal code for the settings was reorganized and made much faster and is now stored in xml for better readibility.
+
+* Uses Unix domain sockets for communication between the various bibledit binaries, for higher speed.
+
+* Removed the startup and shutdown splashscreen. 
+
+# 2.5
+
+27 March 2007.
+
+* There is an easy way to change the type and numbering of a Bible note.
+
+* The Bible notes display the type of numbering: automatic, none, or character.
+
+* Documentation and stylesheets were updated to USFM 2.05.
+
+* Automatic generation of word lists using the markers \w, \wh and \wg, and some markers in user space.
+
+* The colour of the text in the editors can be set, and of the background.
+
+* Improved printing of illustrations.
+
+* A crowd of minor improvements were made to the user interface, and a couple of bugs were removed.
+
+* Several levels of stylesheets can be created, like basic, advanced, full, SIL best practice, etc.
+
+* The general keywords of the Old Testament from scripturechecks were added to Bibledit.
+
+* The helpfile was reorganized.
+
+* Can display the text of the verses of the project notes.
+
+* Displays the outline of the book.
+
+* Can display only the summary of the Bible notes. 
+
+# 2.3
+
+18 January 2007.
+
+* Bug fixes and improvements.
+
+* The automatic renumbering of the endnotes was improved.
+
+* Makes incremental backups and other backups.
+
+* Logs changes in the references of a Bible note.
+
+* Uses a local or remote Subversion repository for backing up data and tracking changes in history.
+
+* The Windows port of Bibledit is assigned low priority, so that more time can be spent on developing Bibledit for Linux.
+
+* Supports collaboration through a remote Subversion repository.
+
+* Shows changes made in a project since a certain date and time or since the most recent review.
+
+* The text of a chapter can be reverted to any date in history on which this chapter was changed.
+
+* A bug was fixed that prevented Bibldit from causing BibleWorks to scroll if BibleWorks runs on another host.
+
+* Improvements were made to the book selection dialog and the print portion selection dialog. 
+
+# 2.2
+
+28 November 2006.
+
+* Minor bugs got fixed and improvements were made to the gui.
+
+* Easier system for creating your own languages, versifications, and mappings.
+
+* A bug that became visible on Ubuntu 6.10 was fixed.
+
+* A mass update tool for project notes was introduced.
+
+* Depencencies on resources that are not on the OLPC was dropped.
+
+* Lots of keyterms are now in Bibledit.
+
+* A bug was fixed in the recognition of references in footnotes and crossreferences.
+
+* More robust concurrent database reading.
+
+* Supports the database from the "Key Terms in Biblical Hebrew" project.
+
+* Some styles got a "print" property, allowing them not to be printed, e.g. for not printing footnotes though they are in the text.
+
+* A project can be set to be editable or not.
+
+* The layout of the parallel Bible was a bit improved for readibility, by using bold and negative text indents for each version.
+
+* The chapter and verse selection dialog was improved.
+
+* Added: A check on spacing after the text belonging to selected markers.
+
+* Importing usfm text can overwrite existing text.
+
+* When printing a project notes in superscript no longer disturb the height of the line containing them.
+
+* Prints endnotes.
+
+* Internal rewrite to clear things up and allow for future expansion. 
+
+# 2.1
+
+26 October 2006.
+
+* The usual thingâ„¢: Fixing of minor bugs and improvements to the user interface.
+
+* Support for colours in the stylesheet.
+
+* Stylesheet system, including import and export, was changed considerably and simplified.
+
+* The bug of a blocking webserver, not accepting connections, was solved.
+
+* Keeps the window position, size and state better.
+
+* Has "My checks" to run several checks at once.
+
+* A highlighting bug was fixed.
+
+* No longer depends on library scripturechecks.
+
+* Some problems were fixed that occurred if no project was loaded.
+
+* Changes ' or / in a projectname to an underscore.
+
+* Custom verse systems can be easily added, either through the internet at Scripture Checks or manually in Bibledit.
+
+* A tool has been added to insert or remove all origin references of footnotes, endnotes and crossreferences.
+
+* Names and abbreviations of the Bible books can be localized. Enter your own language at Scripture Checks.
+
+* Can cause BART, TW, etc., to scroll with Bibledit even if they run in a virtual machine or another computer.
+
+* When the cursor is in a Bible note, and that note has references, the text of the references shows in the quick reference area.
+
+* While inserting a Bible note, such as a cross reference, it can tidy the references and translate the booknames to localized abbreviations.
+
+* Installs an icon in the menu to start Bibledit.
+
+* Improvements in detecting Outpost behind a firewalled Windows installation.
+
+* Automatically installs XEP if it finds the XEP installer files and Java.
+
+* Reordering books is no longer possible at printing time only, but now throughout Bibledit.
+
+* A Windows Installer is available.
+
+* Localized names of the books are now used.
+
+* A major++ internal rewrite was done to clear up dust, make things faster, and allow for future expansion. Any bugs as a result of this, not yet hunted down and killed, are licensed to you under the GPL. 
 
 # 1.9
 
