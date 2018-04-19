@@ -326,7 +326,53 @@ Press "Options" to show more options.
 
 Option "Write the references in the notes in full". This option scans the text to be printed in the footnotes, the endnotes, and the crossreferences. If it finds any references to verses of the Bible, it will include these with the text. For example if there is a crossreference that says "Acts 10.5; 1 Joh. 1:5", then it will include the full text of these verses in that crossreference. This can be useful for checking purposes, whether the crossreferences are correct. 
 
+# File | Print | Project | Change
+
+Allows you to select which portion of the project is going to be printed.
+
+For help on the books selection part, see Selecting books.
+
+To print only a portion of a certain book, double click on the portion at the right of that book. Then you can choose to print from a chapter.verse till another chapter.verse.
+
+To exclude a book from printing, just unselect it.
+
+Everything can be done with either the mouse or with keyboard shortcuts. 
+
 # Edit
+
+## Edit | Revert
+
+When choosing that menu option, the dialog appears with the book and chapter selected that is now opened in the editor.
+
+Bibledit displays all the dates and times that a changes was made in that chapter.
+
+If you double-click on a revision, or press Enter, then the dialog shows the changes that will be applied to the current text if you were to revert to that revision.
+
+Text that will be inserted is shown in bold, and text that will be deleted is visible in strikethrough.
+
+If you press button OK, Bibledit will revert to the "previous text". 
+
+## Edit | Status
+
+Bibledit supports simple project status reporting. In this dialog the status of a project or part of the project can be set.
+
+The dialog consists of four columns. The first one shows all the books, the second one shows all the chapters in a particular book, and the third one displays all the verse in a particular chapter. Finally the last column shows all the tasks that have been defined for the project.
+
+To mark a particular task as being done for a whole book, just select that book in the list, and put a tick in the task.
+
+To mark a task as being done for just one chapter, select the book and the chapter in the list, and put a tick in that task.
+
+And to mark a task as being done for one verse only, select book, chapter, and verse in the lists, and tick that task.
+
+### Notes
+
+1. If a task is checked, it means that it has been done.
+
+2. If a task is unchecked, it means that this one has yet to be done.
+
+3. At times there is another symbol that indicates that the task has not been consistently completed. Such a state occurs when for example the status of a chapter is displayed, and not all the verses of that chapter have a particular task completed. Some have, and others don't.
+
+4. To set the task that have been done for a range of books at once, select the boosk you want, and put tick the task that has been done for that book. Tasks can also be set for a range of chapters, or a range of verses. 
 
 # View
 
@@ -560,6 +606,101 @@ Note the following: (1) the existing entries have been preserved, (2) a new one 
 Note also that any text before the first colon (:) is considered to be the actual entry. If there is no colon, then the whole text will be considered the entry.
 
 # Preferences
+
+##  Preferences | User interface
+
+The dialog for making settings for the user interface.
+
+### Features
+
+Bibledit can be set to be a more advanced tool, or a tool with fewer options. In this way the features that Bibledit offers can be tailored to the user's needs. There are various settings for this.
+
+1. When Bibledit is set with only the basics available, it becomes a very simple Bible editor. It has all user defined features switched off. See below for the user defined features.
+
+2. When Bibledit is set with all features available, it becomes a most powerful Bible editor.
+
+3. When Bibledit is set with user defined features, the user can set which of the features are to be switched on.
+
+If for example all features are ticked, except of "Project management", then the user cannot manage a project, that is, the user cannot change projects, add or delete them.
+
+If for example the "Project notes" are unticked, then the user cannot view or edit project notes.
+
+There is a whole lot of other features that can be switched on or off. The best way to see how this works is just switch these off or on and see for yourself how Bibledit looks.
+
+### Remembering most recent verse
+
+There is an option to remember the most recent verse per chapter. When this option is ticket, it may affect navigation. An example will show how it works.
+
+Let us imagine that the user works in Matthew 2:5. Bibledit will record that the most recent verse in Matthew 2 is verse 5. Next the user goes to Matthew 3:10. Bibledit will again record that the most recent verse in Matthew 3 is verse 10. When the user now instructs Bibledit to go to Matthew chapter 2, Bibledit will remember that the most recent verse in chapter 2 was verse 5. It will therefore go straight to verse 5. When the option is disabled, it would have gone to verse 1. Bibledit will also record that the most recent chapter in Matthew is chapter 2. If the user goes to John, then instructs Bibledit to go to Matthew, Bibledit will remember the most recent chapter and verse for Matthew, and will go straight to Matthew 2:5. 
+
+## Preferences | Tidy Text
+
+The settings in this dialog are used while inserting Bible notes and work on the references in the notes. If the "tidy" function is ticked while inserting for example crossreferences, then the settings apply.
+
+The various tidying functions are described below.
+
+### Translate certain text to book abbreviations
+
+While inserting references, one might prefer to type, for example "Matthew 1.1". References are usually given in their abbreviated form in the footnotes. Therefore, it should be, for example, "Mat. 1.1". This translate function can do that for you. To make it work for the Matthew case, ensure that this function is ticked, scroll the llist of abbreviations down till you reach the Matthew abbreviation, click on the abbreviation, then click at the right side of it under the Texts column. The text now becomes editable. Enter "Matthew", and press Enter.
+
+If you wish to enter several texts that all translate to the abbreviation of Matthew, type them this way: Matthew | Matth. | Mt.. This means that "Matthew", or "Matth." or "Mt." all get tidied to your language's abbreviation of the book of Matthew. 
+
+## Preferences | Remote repository
+
+The Remote Repository Setup Assistant.
+
+See Collaboration for information about what this repository is used for.
+
+### Use remote repository
+
+This setting allows several people to work together on one project.
+
+Several other settings have to be made, as described below.
+
+### Trying out the content tracker
+
+The setup assistant will test the content tracker, whether it is able to perform everything that is needed. Normally the test passes, and you can go forward.
+
+### Action selector
+
+In the next page select which action you'd like to take. For a first repository setup, the default action should be chosen.
+
+### Repository
+
+This is the URL of the repository that Bibledit is going to use. Your system administrator should give you the URL that ought to be filled in here.
+
+Example URLs:
+
+```
+git://biblerepository.com/projects/myproject
+git://localhost/repository
+file:///home/joe/repositories/myproject
+```
+The path should point to an already existing repository, created by the system administrator.
+
+If the repository has been set, the dialog will indicate whether read access to the repository has been granted.
+
+### Clone repository
+
+Press the button to clone the remote repository.
+
+### Write access
+
+If write access has been granted, then things should work fine.
+
+### Push to repository
+
+Normally this step will be skipped. But if you really like your data to be pushed into the repository, or if the repository is still empty, then press the button to push your data to the repository. Use with care because it wipes out anything in the repository, and replaces it with your data.
+
+### Conflict handling
+
+When two users make changes in one line in one verse, and the changes are not compatible, then a conflict will occur. Bibledit will resolve this conflict for you. Settings for that are made in this dialog. You can give preference to "the local data". This means that the data of the other user is lost. Or you can give preference to "the data in the remote repository". This means that your own changes will be overwritten with the changes that are on the server, which actually means that the changes the other user made overwrite your own changes.
+
+When two users make changes in different verses of the same chapter, at the same time, Bibledit will merge those changes.
+
+### Applying the changes
+
+Keep pressing the "Forward" button and at the end "Apply" the settings. 
 
 ## Preferences | Filters
 
