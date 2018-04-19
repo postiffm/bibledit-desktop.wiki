@@ -607,6 +607,42 @@ Note also that any text before the first colon (:) is considered to be the actua
 
 # Preferences
 
+##  Preferences | Text replacement.
+
+Bibledit can replace certain text with other text for printing and export. For example, whenever the text << occurs, it can be replaced with an opening quotation mark. And >> can be replaced with a closing quotation mark.
+
+These texts, and their replacements, can be set through the dialog.
+
+First thing to do is to enable this feature in the dialog.
+
+Next thing is to enter all texts and their replacements. To set a text, click once on the text where it says "Set new text (or replacement) here", then click once again, type the new text, and press Enter.
+
+To remove a text and its replacement, just erase it.
+
+Press Ok to save the values.
+
+Note. When exporting to USFM, no replacement is done. 
+
+## Preferences | Project Notes
+
+It has two tabs where settings can be made.
+
+## Accelerators
+
+There are four accelerators for inserting standard text into a project note when it is being edited. The text that will be inserted can be defined in this tab.
+
+## Categories
+
+Every project notes has a category assigned. The available categories can be viewed here. New ones can be added, or categories can be deleted. The order of the categories can be changed by draggging a category to another location, either above it or below it. Whenever a new note is created, the category that is at the top of the list is assigned to that note. If you'd like to assign another category to the note when creating that note, drag the one you need to the top of the list. 
+
+##  Preferences | Planning
+
+Bibledit supports simple project status reporting.
+
+In this dialog the user can set the tasks assigned to the project. Press button "Tasks" to access the list of tasks. By default a standard list is provided, but the user can add and remove items, and reorder them by dragging them to a new position.
+
+The user also can set how long a task will take per chapter to complete it. Press button "Duration" to set these values. The duration can be set as so many days per chapter, for example 0.5 days per chapter. 
+
 ##  Preferences | User interface
 
 The dialog for making settings for the user interface.
