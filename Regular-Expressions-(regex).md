@@ -1,4 +1,4 @@
-This reference was assembled using information in Regular Expressions. The author, Bruce Barnett, gave permission to use the information.
+This reference was assembled using information in [Regular Expressions](http://www.grymoire.com/Unix/Regular.html). The author, Bruce Barnett, gave permission to use the information.
 
 # What is a Regular Expression?
 
