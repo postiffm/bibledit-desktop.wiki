@@ -13,11 +13,11 @@ Bibledit-Desktop supports USFM 2.3, with plans to move soon to later editions.
 In the example below we wish to print a cover with the word "Bible" in the middle.
 
 To do that, the following code is put in the book "Other Material":
-
+```
 \zelastic
 \mt Bible
 \zelastic
-
+```
 The picture below shows how the page looks like and how the elastics have been used to achieve the vertical outline of the word "Bible".
 
 elastic
@@ -27,12 +27,12 @@ The first "\zelastic" line connects the first elastic to the top of the page. Th
 This it how it basically works. More elastics can be added, e.g. if another elastic would be added below the last, the result would be that the word "Bible" would move up.
 
 Consider the following code:
-
+```
 \zelastic
 \mt Bible
 \zelastic
 \mt3 Bible Society
-
+```
 This puts "Bible Society" at the bottom of the page, and "Bible" in the middle, using two elastics. This shows another property of elastics: whenever elastics are used on a page, the whole page is filled, either with text, as in this example, or with white space.
 
 Note. Elastics works in layouts with one column. A feature request for support in two-column layouts can be submitted, if this is needed. 
