@@ -27,9 +27,9 @@ A marker always starts with a backslash (\) at the beginning of a line of text i
 \p paragraph
 
 \v verse
-
+```
 Here follows a part of the book of John.
-
+```
 \id JHN
 
 \mt2 The Gospel according to
