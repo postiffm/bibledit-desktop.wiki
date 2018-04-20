@@ -617,3 +617,221 @@ Click your username in the left column, choose My Documents->Adapt It Unicode Wo
 Quotation marks
 
 Use < and > for single opening and closing quotes and << and >> for double opening and closing quotes. Bibledit will automatically replace these symbols with curved quotation marks when the text is printed or exported.
+
+# Merging 
+
+## Introduction
+
+At times there may be a need to branch off a translation project, so that two translation projects exists, the main one and the branch. Various people then can work on the branch. After some changes have been made, there may be a need to merge the branched project back into the main project.
+
+Some teams have a main project and an edited project. The main project is maintained by one person. All the members of the team work on the edited project. At times the person that maintains the main project would wish to merge the data of the edited project into the main one.
+
+Bibledit provides the "Merge" tool for the above scenarios and for any other scenario the user can use it for.
+
+## Setup
+
+In order for data of two projects to be merged succesfully, both of the projects need to have what is called a common ancestor. That means that going back in the history of the projects, there must be a moment in time that the data of the projects was the same. Usually this is accomplished by:
+
+1. Making a copy of the main project. The main project remains as it is, and the copy of that project becomes the "edited" project.
+
+2. Exporting a file of one project and importing it into the other one.
+
+So, the setup is simple. Just take one project, or export from one project and import it into the other one. The data of these two projects is now capable to be merged after some changes have been made in the text.
+
+## Operation
+
+So, how does the merge work?
+
+The first step is to open two projects in the same window, so that both of these projects are visible at the same time.
+
+Then open the merge window.
+
+In the merge window, it asks for the master project, and the edited project. If both of these are selected, then the text of the projects will show up in the window.
+
+Any changes are visible in that window. Additions are marked in bold and deletions in strike-through. It is important to know at this stage that any footnotes, endnotes and crossreferences are not marked this way.
+
+If the editor goes to another chapter, the changes will be reloaded.
+
+There are also two buttons in the merge window, one labelled "Previous", and one "Next". These buttons, if clicked, will look for the next or previous chapter that has changes.
+
+Then there is the "Merge" button. Clicking this button starts the merge procedure.
+
+It shows various possible actions to take. These are described below.
+
+## Merge chapter of edited project and master project
+
+Once the merge operation starts it looks through the history of both projects to find the common ancestor for this chapter. It then tries the merge operation. If all went fine, then that's it: The job has been done.
+
+Here follows a bit of a description of the merge process. It is not so that the last change that was made in any of the projects will be taken. It works slightly different. There is the master project, and the edited project. If the user merges these both, then the tool is going to look back in the history of all changes ever made in that chapter, till it finds the point that this particular chapter is the same in both master and edited project. It then looks at the changes made in the master project, and tries to keep these. It also looks at the changes made in the edited project, and tries to keep these too. It then puts both of these changes in a new chapter, and finally saves that chapter in both master and edited project, so that we can truly say that a merge has occurred. The goal is that this chapter is going to be merged, and will after merge be the same in both projects.
+
+If all did not go well, then that means that there were changes in both of the projects that would affect one and the same place. Bibledit does not know in such a case which of the two changes is the correct one, and needs the user to select the correct text. A window will then open showing one or more pairs of buttons. Each button has a label showing the possible text. Clicking on the one button inserts the one text, and clicking the other button inserts the other text. If you click a button, it means that you approve of the text that is in its label. When all places have been corrected, then the OK button at the bottom of the window becomes active. Clicking that saves the text, and ends the merge operation.
+
+## Merge chapter of edited project and master project, and approve of each change as compared to master project
+
+This is an addition to the simple merge procedure as descibed above. The extra thing here is that changes are not automatically accepted. Each change must be approved of manually. A window becomes visible that allows to approve of change. If a button has a "+", then it means there is an addition to the master project. And if it has a "-", then that means that something was deleted from the master project. Approval of a change is made by just clicking the button. Once one or more changes have been approved, if the user clicks the "Save" button, then the changes will be saved in the master project. Change won't be saved to the edited project. If that is desired, as it usually is, then the merge operation should be repeated, with the option chosen to copy the chapter from the master project to the edited project.
+
+## Copy chapter of master project to edited project
+
+This copies a chapter from the master project to the edited project. The chapter to be copied is the one that is visible in the editor.
+
+## Copy everything of master project to edited project
+
+This copies everything from the master project to the edited project. Useful for ensuring that the edited project is the same as the master. 
+
+# Styles
+
+## What is a style?
+
+Styles mark the parts of discourse that a block of text belongs to, and secondly determine how the text will look when printed.
+
+Styles are given in the text with markers, or more fully Unified Standard Format Markers, shortened USFM.
+
+Styles are bundled in a stylesheet.
+
+Each project has one stylesheet attached.
+
+## How do I access the style functions?
+
+This will be discussed later on this page.
+
+## How do I search for a particular style?
+
+If you know which category the style is in, expand that category and locate the style.
+
+Else expand all categories through function Expand all, then focus the Styles Area, and start typing the first couple of letters of the style marker (not the style name). The cursor will move to the style you look for. Pressing the up arrow or down arrow will take you to the previous or next category that starts with these letters.
+
+## How to insert a style?
+
+Do it through function Insert.
+
+The style will be inserted at the cursor postion.
+
+There are styles that have a begin- and end marker, and if a word has been selected, and such a style is chosen, the selected word will be put in that style.
+
+## What are categories?
+
+Styles have been divided into categories for better overview. See USFM.
+
+The categories can be expanded or collapsed.
+
+There is a category called "Other styles". Any styles Bibledit does not know where to put go into this category. If somebody defines his own styles, these styles will go into this category.
+
+## How can I change something to the styles?
+
+To start editing a style, check the Edit mode.
+
+When there is a small tick at the left of the Edit mode, like so: âˆš Edit mode, then the mode is checked, else it is unchecked.
+
+Once the Edit mode is on you can start using the editing functions in the menu.
+
+## How can I create a new style?
+
+Do it through function New.
+
+If the style is known in Bibledit's templates, it will fill all the values in for you. The values can be edited.
+
+Else, after you've created the new style, edit the style.
+
+## How can I edit a style?
+
+Through function Properties.
+
+This will bring up a window where you can edit this style.
+
+The style determines how the text affected by it will look once printed.
+
+All styles should speak for themselves.
+
+Notes:
+
+* Where there is the choice to span two columns, this refers to the two-column layout normally used in a Bible. A major header normally spans these two columns, but a minor header does not.
+
+* A paragraph can be a main title, a subtitle, a section heading, a normal paragraph, and so on. At present these settings are used during exporting a project to SWORD.
+
+## How to delete a style?
+
+In the Styles Area, select the style or the styles you wish to delete, and choose the Delete function.
+
+## What are the recently used styles?
+
+When a style has been inserted in the text, it will then also be displayed in the category "Recently Used", and will be accessible from there too. A maximum of 30 styles will be displayed. The styles are sorted on usage count, and the most used styles appear at the top of the list.
+
+When a style has been inserted in the text, it will then also be displayed in the category "Recently Used", and will be accessible from there too.
+
+These recently used styles are attached to the stylesheet. This implies that if another stylesheet is opened, the recently used styles may change.
+
+These styles can be deleted. Just select the style or styles you wish to delete, and choose the Delete function. Or select the category itself, and delete it.
+
+If any style is deleted, and this style happens to be in the recently used category, it will be removed from there also.
+
+## How do I switch to another stylesheet?
+
+A stylesheet can be opened through function Stylesheet - Switch.
+
+The new stylesheet will be attached to the project that is open.
+
+## How do I create a new stylesheet?
+
+Choose function Stylesheet - New. More information is available.
+
+## How do I rename a stylesheet?
+
+Choose function Stylesheet - Rename.
+
+## How can I delete a stylesheet?
+
+Choose function Stylesheet - Delete. A list of available stylesheets comes up. The one currently opened is not shown so that it cannot be deleted by accident. Select a stylesheet and press Ok. The selected stylesheet will be deleted.
+
+## How to export or import a stylesheet?
+
+That's done through function Stylesheet - Export or Stylesheet - Import.
+
+A stylesheet is exported as a database. This database contains all the individual styles that are in that stylesheet. It asks for a filename, adds the right extension to it, and then saves the file, for example, as "Standard.sql5".
+
+This same database can be imported in Bibledit.
+
+Thus stylesheets can be shared among users.
+
+Functions that work with styles are used in various ways.
+
+## Working in the Stylesheet window
+
+To focus the Stylesheet window, do any of the following:
+
+* Choose menu File / Styles.
+
+* Or click in the Stylesheet window.
+
+* Or press Shift+F5 once or more until the Stylesheet window has focus.
+
+* Or press Ctrl+S.
+
+## Working with styles
+
+The first thing to do when working with styles is to focus the Stylesheet window.
+
+If the categories are still collapsed you can expand them. Focus the category and expand it.
+
+Then you can use the up or down arrows to move the cursor to a particular style, or click on a style.
+
+* Then choose menu File / Styles, and then one of the functions.
+
+* Or right-click in the Stylesheet window and choose one of the functions from the Styles pop-up menu.
+
+* Or press Shift+F10 to open the Styles pop-up menu, and choose one of the functions.
+
+Double-click a style to insert it in the text, or when the Edit mode is on, to edit this style.
+
+If the focus is on a style you can press Enter to insert that style.
+
+You can press Insert to create a new style, and Delete to remove a style, provided the Edit mode is on.
+
+## Working with stylesheets
+
+The first thing to do when working with stylesheets is to open the Stylesheet submenu. To do this:
+
+* Choose menu File / Styles / Stylesheets, and then one of the functions.
+
+* Or right-click in the Stylesheet window and choose function Stylesheets, and then one of the functions from the Stylesheets submenu.
+
+* Or in the Stylesheet window press Shift+F10 to open the Styles pop-up menu, choose function Stylesheets and choose one of the functions in that submenu. 
