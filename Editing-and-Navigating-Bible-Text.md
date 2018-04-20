@@ -116,3 +116,25 @@ The text is displayed in formatted form. This means that the raw USFM code is hi
 If the user wishes to view or edit the raw USFM code, there is a setting for this in menu View / USFM code. If this menu entry is ticked, the raw USFM code can be edited. If the tick is removed it reverts to the normal formatted view.
 
 In the formatted view, the stylesheet will determine what part of the text is formatted and what is left unformatted. If the stylesheet contains all the styles in the document, then everything will be formatted. If a style is in the document, but not in the stylesheet, than that particular style will be shown unformatted, but the rest is still formatted. In this way, by using various stylesheets with more or less styles, Bibledit can be more or less formatted. In this way the user has a lot of flexibility to fine-tune the view. Some styles will always be unformatted.
+
+# Navigation
+
+There are keyboard accelerators for moving to the next or previous verse, chapter or book. There is also a toolbar with controls for the same purpose.
+
+If going to a next verse, but Bibledit is already at the last verse of a chapter, it will then go to the first verse of the next chapter. Same for the next chapter, if Bibledit is at the last one of a book, it will go to the first one of the next book.
+
+Left on the toolbar there are two arrows. The left arrow takes you to the place in the Bible that you have recently viewed. The right arrow will take you back to where you came from. You can click an arrow several times, if you have viewed enough places.
+
+There is also a keyboard accelerator for going to any Bible reference. This is Ctrl-G. The "G" stands for "Go to". It accepts many different forms of a Bible reference. If the editor displays Matthew 1:10, for example, and the user enters "11", it will go to the next verse. If "2:3" is entered, or "2 3", then the editor will go to Matthew 2:3. If "Gen 1:10" is entered, it will go to Genesis 1:10. And so forth.
+
+Bibledit can remember the most recent verse per chapter, and the most recent chapter per book. This is supposed to assist with the navigation through the Bible and make it faster. It should be enabled in the User interface options.
+
+To move the keyboard focus to a text editor press F5.
+
+Shift+F5 takes you to one of the tools windows. Pressing it repeatedly focuses all open tool windows in sequence.
+
+Ctrl+F5 goes to the project notes window.
+
+Repeatedly pressing the Tab key moves between all windows counter-clockwise, and Shift+Tab moves the focus between the windows clockwise.
+
+Moving with the Up/Down arrow key to a certain verse and then use Alt-Left arrow key jumps back to the verse you started to move from. If you use the Up/Down arrow key several time you can use the Alt-Left arrow key also several times. The Alt-Right arrow key works too. It goes in the history to the next in a whole series of moves. 
