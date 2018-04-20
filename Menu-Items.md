@@ -495,7 +495,49 @@ The dialogs for inserting Bible notes have been designed to improve efficiency a
 
 When the dialog opens, the first entry gets focused, and you can type text there. On pressing Enter the next entry focuses, and so on, until the Ok button gets focused. Pressing Enter again inserts the note.
 
-# Check
+# Check | Key terms
+
+To start checking terms in Bibledit, in the Checking menu choose Key terms. A new window will open. This is the "Check keyterms" window.
+
+At the top of the window you can choose which collection of words to check.
+
+The window will also display a list of keyterms in that collection.
+
+Let's check the translation you made for the word "lamb" in the New Testament.
+
+Choose the Flora and Fauna of the New Testament.
+
+In the list of keyterms, locate the first "lamb". Click on the link to activate this keyterm.
+
+Extra information about "lamb" will be displayed.
+
+Any references that have the word "lamb", or should have it, will be displayed as well.
+
+If you'd like to more closely examine or change a passage that has the word "lamb", you can click on the blue reference. For example, when you would click on John 1:36, the editor would then go to that references, and you can change if needed.
+
+Still further down a list of correct renderings for "lamb" becomes visible. Initially this list is empty.
+
+To add a rendering, click once on <Enter a new rendering here>, and then press Enter. Type the word, e.g. "wundlu", and press Enter. You'll find that, if this rendering, the word "wundlu", is found in the texts, it shows it as bold.
+
+A faster way of adding renderings is to select text and then press Ctrl-C as if copying that text to the clipboard. The rendering will be added as a whole word, and if there was any capital in the word, the case sensitive option will be set too.
+
+In the renderings you can set whether a rendering is supposed to be a whole word, and whether the word is case sensitive.
+
+To remove a rendering from the list, click once on the word to be removed, then press Enter, remove the word, and press Enter again.
+
+## Notes
+
+- The keywords are divided into collections. If you select a particular collection, then the keyterms in the other collections are not displayed.
+
+- The renderings are stored with the project.
+
+- If the user clicks a verse, the editor will also display that verse.
+
+- It is possible to have the keyterms in the active verse show up while you are translating. The renderings, if any have been entered, will show up too. This will help the translator, so that he can choose the same rendering if the same keyterms occurs in that verse. To show the keyterms, choose menu View / Keyterms in verse.
+
+- New keyterms can be imported, existing keyterms can be exported, and collections of them can be deleted.
+
+- Some references have the keyterms only implied by their context. That means that the key terms does not occur in the verse literally, but only by implications. To mark such verses correct, select a reasonable part of the verse and add it to the renderings. Then, the verse will be marked correct. Or just leave it as marked incorrect. 
 
 # Tools
 
