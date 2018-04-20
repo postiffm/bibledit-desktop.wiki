@@ -1,3 +1,5 @@
+This can be confusing. We are not talking about the github repository for the source code of Bibledit-Desktop. Instead, we are talking about setting up a repository that contains your Bible translation. This repo is useful to track changes, share with others, etc. You can set up a repository in several different locations.
+
 # USB flash drive repository setup
 
 ## Introduction
