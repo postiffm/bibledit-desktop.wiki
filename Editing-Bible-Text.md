@@ -69,7 +69,7 @@ This is a section heading, and will be printed in the text as a heading, usually
 ```
 This is the text of verse one.
 
-More information on [USFM](https://github.com/postiffm/bibledit-desktop/wiki/_new) is available.
+More information on [USFM](https://github.com/postiffm/bibledit-desktop/wiki/USFM-Reference) is available.
 
 # Data
 
