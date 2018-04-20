@@ -380,9 +380,68 @@ And to mark a task as being done for one verse only, select book, chapter, and v
 
 # View
 
-## Project Notes
+## View | References
 
- Access this dialog through menu View / Project notes.
+### Introduction
+
+When speaking about references, we refer to the list of references available in the references window. It is a list of verses, e.g. Genesis 2:2.
+
+### How to load references?
+
+References are loaded in the references window.
+
+References can be loaded as a result of:
+
+* A search operation.
+* Opening a list of references, through menu View / References, then click [actions] and then "Import a list of references".
+* Checking.
+* Getting them from a project note.
+
+When a list of references is opened, up to three words can be chosen to be highlighted in the text editor, when a reference is activated in the references window.
+
+### How to go to a reference?
+
+The references list is used to quickly navigate to the verse referred to. Just click on the reference and Bibledit presents that verse in the text editor.
+
+Navigation aids:
+
+* Next Reference (F6): Actives the first reference, or if one is active already (except the last one), the next one.
+
+* Previous Reference (Shift+F6) Actives the first reference, or if one is active already (except the first one), the previous one.
+
+### How to save references?
+
+A list of references can be saved through menu, File | Export. See information about exporting data.
+
+### How to hide references?
+
+Any references that are at present in the references window can be hidden for the future. Click [actions], then "Hide ... from now on". It won't come back in the future.
+
+The list of references that has been hidden can be seen and edited via [actions], then "Manage the hidden references".
+
+### How to print references?
+
+To print references, including the text they refer to, type Ctrl+P or choose menu File - Print. Follow the screen.
+
+### How to go back to an original reference?
+
+When working in a text and going to another reference, it is important to have a way to go back to the original reference.
+
+The Previous/Next in the toolbar (green arrows to the left/right) can be used to go to the the original reference in the text editor. This is the text before any reference of the references window was activated.
+
+### How to copy the references to the clipboard?
+
+Select the text to copy with the mouse, and press Ctrl-C. This will copy the selected text to the clipboard.
+
+### View | Related Verses
+
+All the verses in your translation have other verses related to them in some way. To see these related verses, choose menu View | Related verses. A new window will open. This is called the Related verses window.
+
+This tool may be very useful during translation. If you ever had to translate a difficult word, and can't remember how this word was translated before, then the Related verses window may show you the related verse. If you then click on that verse, you may be able to find out how again this word was translated. 
+
+## View | Project Notes
+
+Access this dialog through menu View | Project notes. Project notes are notes that concern the entire translation project.
 
 In this dialog settngs can be made that influence which project notes are displayed, and how they are displayed.
 
@@ -457,9 +516,9 @@ Links to web tools (and on Windows, Bibleworks) that open those tools to the ver
 
 ### Introduction
 
-This dialog comes up when choosing menu Insert / Footnote or Endnote or Crossreference.
+This dialog comes up when you choose menu Insert | Footnote, Endnote or Crossreference.
 
-The dialog aids you while inserting bible notes.
+The dialog aids you while inserting Bible notes. These notes are notes on specific parts of the text of the Bible.
 
 ### Numbering
 
@@ -538,6 +597,72 @@ To remove a rendering from the list, click once on the word to be removed, then 
 - New keyterms can be imported, existing keyterms can be exported, and collections of them can be deleted.
 
 - Some references have the keyterms only implied by their context. That means that the key terms does not occur in the verse literally, but only by implications. To mark such verses correct, select a reasonable part of the verse and add it to the renderings. Then, the verse will be marked correct. Or just leave it as marked incorrect. 
+
+# Other Checks
+
+## Introduction
+
+Bibledit contains a number of tools to check the text. Most of these are accessible through menu Check.
+
+Any undesired checking results can be hidden for the future, so that they don't appear again if the same check is ran again. To hide such a result, right-click in the References Area, and choose "Hide from now on".
+
+## Character inventory
+
+This check, accessible through the menu, Check - Characters - Inventory, gives a list of all characters in the project, and the count of each character.
+
+Due to newline handling on Linux the character counter will only include U+000A but not U+000D. After importing the file the U+000D completely disappears and so will not be counted.
+
+A character can occur anywhere in the output html file, depending on how sorting is done.
+
+The file will be visible in the Internet browser, which will supply its own default font so as to ensure the character becomes visible. No particular font is enforced.
+
+The check does not handle legacy encoded data. This is because anything with such data will be converted to Unicode when imported in Bibledit, and so the character counting check will never encounter anything else but Unicode.
+
+## Compare punctuation
+
+Paratext had a check called "Compare Punctuation". How do I compare punctuation in Bibledit?
+
+Comparing punctuation in Bibledit is done through the Advanced Find functions.
+
+Open the first project, and search for e.g. a question mark. The search results will be loaded in the References Area.
+
+Open the second project, and go to advanced search, and search for the question mark again. Remove the search results from the ones already in the References Area. The References Area will now contain the verses that do have the question mark in the first project, and not in the second.
+
+Next do it the other way round. Search in the second project, then with advanced search in the first. The References Area will now contain the verses that do have the question mark in the second project, but not in the first.
+
+## Check matching pairs
+
+Checks whether punctuation that is part of a pair makes a complete pair. For example, the opening bracket [ also needs the closing bracket ].
+
+The check knows about 160 matching pairs of punctuation, and checks them all.
+
+Pairs that should not be checked can be ignored. No reports will be given on these characters.
+
+## Check unwanted patterns
+
+This check looks for patterns that are unwanted. For example, when the pattern " ?", that is a question mark preceded by a space, is unwanted, enter this in the dialog box of the check, and from now on this unwanted pattern will be reported.
+
+## Check unwanted words
+
+This looks for unwanted whole words in the text, and reports them when they have been found.
+
+In the dialog, you can enter a list of whole words to be looked for, one word per line.
+
+## Repeating words
+
+This check aims to find repeating words, as sometimes, but not always, repeating words are a mistake. For example if the text has "Jesus said said: Whoever follows me ...", then the "said said" is a repeating word entered by mistake. This check will find these.
+
+This check will also find repeating words that are not a mistake. For example consider this USFM text:
+
+\x - \xo 1.6: \xt Matt. 10.2; 3 John 1:1.\x*
+
+This check will say that the word "1" repeats. It does so because the crossreference "3 John 1:1" has a repeating "1". Both chapter and verse are 1. To prevent these false hits enter an "Ignore" word of ":". If this colon is entered in the list, it no longer will find the "1" repeating.
+
+Some languages have words with reduplicated roots which could be separated with hyphens, e.g., manuk-manuk. The check will mark "manuk" as repeating. If the hyphen (-) is entered under the "Ignore" button, then this words will no longer be marked as repeating.
+
+## Notes
+
+Some of the checks produce references in the reference area. The references so produced can be used to quickly go to the relevant places in the Bible. And the references can also be printed. 
 
 # Tools
 
