@@ -29,7 +29,7 @@ A marker always starts with a backslash (\) at the beginning of a line of text i
 \v verse
 
 Here follows a part of the book of John.
-```
+
 \id JHN
 
 \mt2 The Gospel according to
@@ -42,6 +42,7 @@ Here follows a part of the book of John.
 
 \v 1 In the beginning was the Word, and the Word was with God, and the Word was God.
 ```
+
 Explanation of markers used.
 ```
 \id JHN
