@@ -28,17 +28,17 @@ These are subsets of the larger Bibles International key terms lists. If you wan
 
 Other subsets of key terms are easy to generate using a script. Let me know if you need another set not listed here.
 
-[Pentateuch](http://fbcaa.org/bibledit/KeyTermSubsets/BI_OT_Keyterms_Pentateuch.txt)
-[Historical books](http://fbcaa.org/bibledit/KeyTermSubsets/BI_OT_Keyterms_Historical.txt)
-[Psalms and Proverbs](http://fbcaa.org/bibledit/KeyTermSubsets/BI_OT_Keyterms_PsalmsProverbs.txt)
-[Poetic books](http://fbcaa.org/bibledit/KeyTermSubsets/BI_OT_Keyterms_Poetry.txt)
-[Major Prophets](http://fbcaa.org/bibledit/KeyTermSubsets/BI_OT_Keyterms_MajorProphets.txt)
-[Minor Prophets](http://fbcaa.org/bibledit/KeyTermSubsets/BI_OT_Keyterms_MinorProphets.txt)
-[Gospels](http://fbcaa.org/bibledit/KeyTermSubsets/BI_NT_Keyterms_Gospels.txt)
-[Acts](http://fbcaa.org/bibledit/KeyTermSubsets/BI_NT_Keyterms_Acts.txt)
-[Pauline Epistles & Hebrews](http://fbcaa.org/bibledit/KeyTermSubsets/BI_NT_Keyterms_Pauline.txt)
-[General Letters](http://fbcaa.org/bibledit/KeyTermSubsets/BI_NT_Keyterms_GeneralLetters.txt)
-[Revelation](http://fbcaa.org/bibledit/KeyTermSubsets/BI_NT_Keyterms_Revelation.txt)
+* [Pentateuch](http://fbcaa.org/bibledit/KeyTermSubsets/BI_OT_Keyterms_Pentateuch.txt)
+* [Historical books](http://fbcaa.org/bibledit/KeyTermSubsets/BI_OT_Keyterms_Historical.txt)
+* [Psalms and Proverbs](http://fbcaa.org/bibledit/KeyTermSubsets/BI_OT_Keyterms_PsalmsProverbs.txt)
+* [Poetic books](http://fbcaa.org/bibledit/KeyTermSubsets/BI_OT_Keyterms_Poetry.txt)
+* [Major Prophets](http://fbcaa.org/bibledit/KeyTermSubsets/BI_OT_Keyterms_MajorProphets.txt)
+* [Minor Prophets](http://fbcaa.org/bibledit/KeyTermSubsets/BI_OT_Keyterms_MinorProphets.txt)
+* [Gospels](http://fbcaa.org/bibledit/KeyTermSubsets/BI_NT_Keyterms_Gospels.txt)
+* [Acts](http://fbcaa.org/bibledit/KeyTermSubsets/BI_NT_Keyterms_Acts.txt)
+* [Pauline Epistles & Hebrews](http://fbcaa.org/bibledit/KeyTermSubsets/BI_NT_Keyterms_Pauline.txt)
+* [General Letters](http://fbcaa.org/bibledit/KeyTermSubsets/BI_NT_Keyterms_GeneralLetters.txt)
+* [Revelation](http://fbcaa.org/bibledit/KeyTermSubsets/BI_NT_Keyterms_Revelation.txt)
 
 # Version 4.10, Released 4/4/2017
 
