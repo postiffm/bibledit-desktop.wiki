@@ -4,6 +4,8 @@ Bibledit-Desktop (formerly bibledit-gtk) is a program that aims to help Bible tr
 
 Bibledit was designed for a purpose: To honor to God by making it easier to give people get access to the Word of God so they can be saved (Romans 10:17).
 
+[See here for version history and change log](https://github.com/postiffm/bibledit-desktop/wiki/Version-History-and-Change-Log)
+
 ## Features
 * Native USFM text editor, several can be opened at once
 * Project notes editor
