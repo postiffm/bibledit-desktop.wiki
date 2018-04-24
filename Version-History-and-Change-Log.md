@@ -5,6 +5,7 @@
 * Finished drop of OLPC support
 * Preparation for moving to gtk3 libraries
 * Fixes to cross-reference database (generator script had some bugs)
+* Re-organized documentation available at https://github.com/postiffm/bibledit-desktop/wiki
 
 # Version 4.13, Released 3/28/2018
 
