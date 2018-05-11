@@ -1,3 +1,13 @@
+# Version 4.15, Released 5/11/2018
+
+* Add English Majority Text version to the Analysis window
+* Support tools for above
+* Fix command-line argument handling
+* Fix Bibleworks export to put out Windows-1252 codepage character set (it was exporting some 2-byte characters)
+* All dialog boxes and assistant windows have transient_parent set
+* Further preparatory work for repeated phrase checking tool
+* French translation update and stylesheet internationalization
+
 # Version 4.14, Released 4/24/2018
 
 * Fixes for French language interface on Windows; internationalized stylesheet
