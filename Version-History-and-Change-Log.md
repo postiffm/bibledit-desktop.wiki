@@ -7,6 +7,7 @@
 * All dialog boxes and assistant windows have transient_parent set
 * Further preparatory work for repeated phrase checking tool
 * French translation update and stylesheet internationalization
+* Video: https://www.youtube.com/watch?v=WPLT7XnxcGM
 
 # Version 4.14, Released 4/24/2018
 
