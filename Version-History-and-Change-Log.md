@@ -8,6 +8,7 @@
 * Further preparatory work for repeated phrase checking tool
 * French translation update and stylesheet internationalization
 * Video: https://www.youtube.com/watch?v=WPLT7XnxcGM
+* Download: https://www.fbcaa.org/bibledit/Bibledit-64-4.15.exe
 
 # Version 4.14, Released 4/24/2018
 
