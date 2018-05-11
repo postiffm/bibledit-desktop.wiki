@@ -101,7 +101,7 @@ You should see the list of collections that now includes three "BI" keyterm list
 * View | External Resource | Bibleworks that tells Bibleworks to navigate to the current verse of Bibledit. Works best if you already have Bibleworks open.
 * Printing through internal typesetter now does not use Bibledit Windows Outpost; instead it directly produces and opens the PDF file.
 
-#Version 4.9.5
+# Version 4.9.5
 
 * View | Tile Windows menu item to tidy up your desktop. Hat tip: code from Birch Champeon.
 * USFM export option to merge Bible book USFM files into a single combined USFM. Useful for mass InDesign import. Hat tip: Idea from Alex Wheeler.
