@@ -26,3 +26,4 @@ Make sure to change the first four lines of the style.
 
 That all is still not enough to get Bibledit-Desktop to recognize the new style.
 
+Then, you have to add the new marker to check_validate_usfm.cpp and any checks that it needs (in at least two places). This should not be necessary, or, perhaps better said, there should be a way that this can all be based on the xml description file for usfm so it is easier to upgrade new markers.
