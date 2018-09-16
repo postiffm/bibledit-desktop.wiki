@@ -19,10 +19,10 @@ Doing the Build
 
 1. cd bibledit-desktop
 1. ./autogen.sh
-1. ./configure
+1. ./configure (or something like  ./configure --prefix=/home/user)
 1. make
-1. sudo make install
-1. Run the program from /usr/bin/bibledit-desktop (was bibledit-gtk)
+1. sudo make install (or just make install if you configured to a prefix folder that you own)
+1. Run the program from /usr/bin/bibledit-desktop (or ~/bin/bibledit-desktop if you configured as above)
 1. I recommend you lock the icon in Ubuntu launcher.
 
 # Building in Windows
