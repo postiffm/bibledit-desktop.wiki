@@ -10,7 +10,11 @@ The following files are relevant:
 
 The \ili marker does not have an endmarker like \rq \rq* and many others.
 
-To add the \ili marker, I had to add it to usfmtools.cpp in the IntroductionOtherElements section. Make sure to change the first four lines of the style. 
+To add the \ili marker, I had to add it to usfmtools.cpp in the IntroductionOtherElements section. 
+
+And then also stylesheet.xml (#2 above) which will get copied to Standard.xml2 (#1 above). But it will only be copied if the Standard.xml2 is first erased, and you do a make install from bibledit-desktop to copy the new stylesheet.xml from the build directory into the /usr/share/bibledit-desktop directory. 
+
+Make sure to change the first four lines of the style. 
 
 `<style marker="ili2">`
 
@@ -19,8 +23,6 @@ To add the \ili marker, I had to add it to usfmtools.cpp in the IntroductionOthe
 `<name translatable="yes">Introduction List Entry Level 2</name>`
 
 `<info translatable="yes">An introduction list entry, level 2</info>`
-
-And then also stylesheet.xml (#2 above) which will get copied to Standard.xml2 (#1 above). But it will only be copied if the Standard.xml2 is first erased, and you do a make install from bibledit-desktop to copy the new stylesheet.xml from the build directory into the /usr/share/bibledit-desktop directory. 
 
 That all is still not enough to get Bibledit-Desktop to recognize the new style.
 
