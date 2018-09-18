@@ -4,7 +4,7 @@ The following files are relevant:
 
 1. User directory ~/.bibledit/stylesheets/Standard.xml2 - this had no \ili in it.
 2. Source directory templates/stylesheet.xml - this had no \ili in it. It is the same as above, Standard.xml2. This file is copied to the package data dir, e.g. /usr/share/bibledit-desktop on Linux, to ~/.bibledit/stylesheets/Standard.xml2 by Bibledit in stylesheetutiles.cpp:stylesheet_create_new().
-3. Source directory templates/usfm.xml - this has \ili.
+3. Source directory templates/usfm.xml - this has \ili. This is read by usfmstandard.cpp 
 4. Source directory usfm/usfm.sty - this has \ili, ili1, ili2 (version 2.208 updated Apr 21, 2009 Jeff Klassen)
 5. Source directory BiblesInternational/BI_usfm_005.sty (derived from 2.503, version 23 Apr 2018). Very similar to above, but over 100 diffs.
 
@@ -30,4 +30,6 @@ Then, you have to add the new marker to check_validate_usfm.cpp and any checks t
 
 Now about the \rq marker, I added a check in check_validate_usfm.cpp to make sure that it has an endmarker. That works well. But when I manually added \rq* everywhere it needs to be, it shows up in the formatted text view, as well as the USFM view. So for some reason, Bibledit-Desktop doesn't understand that it is an endmarker.
 
-The solution to this is...
+The solution to this is to first check usfm.xml. It says that rq hasendmarker="yes". And though there are a few of these, one particular translation I examined had only two markers that actually have endmarkers: \qt..\qt* and \rq..\rq*.
+
+I realized that I don't know what the type and subtype numbers mean in the stylesheet.xml. type is from enum style.h::StyleType.
