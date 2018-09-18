@@ -10,9 +10,9 @@ The following files are relevant:
 
 The \ili marker does not have an endmarker like \rq \rq* and many others.
 
-To add the \ili marker, I had to add it to usfmtools.cpp in the IntroductionOtherElements section. 
+To add the \ili marker, I had to add it to usfmtools.cpp in the IntroductionOtherElements section.
 
-And then also stylesheet.xml (#2 above) which will get copied to Standard.xml2 (#1 above). But it will only be copied if the Standard.xml2 is first erased, and you do a make install from bibledit-desktop to copy the new stylesheet.xml from the build directory into the /usr/share/bibledit-desktop directory. 
+And then also stylesheet.xml (#2 above) which will get copied to Standard.xml2 (#1 above). But it will only be copied if the Standard.xml2 is first erased, and you do a make install from bibledit-desktop to copy the new stylesheet.xml from the build directory into the /usr/share/bibledit-desktop directory (which is where bibledit takes a copy from to put into the user's directory).
 
 Make sure to change the first four lines of the style. 
 
@@ -27,3 +27,7 @@ Make sure to change the first four lines of the style.
 That all is still not enough to get Bibledit-Desktop to recognize the new style.
 
 Then, you have to add the new marker to check_validate_usfm.cpp and any checks that it needs (in at least two places). This should not be necessary, or, perhaps better said, there should be a way that this can all be based on the xml description file for usfm so it is easier to upgrade new markers.
+
+Now about the \rq marker, I added a check in check_validate_usfm.cpp to make sure that it has an endmarker. That works well. But when I manually added \rq* everywhere it needs to be, it shows up in the formatted text view, as well as the USFM view. So for some reason, Bibledit-Desktop doesn't understand that it is an endmarker.
+
+The solution to this is...
