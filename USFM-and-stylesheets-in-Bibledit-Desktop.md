@@ -28,8 +28,10 @@ That all is still not enough to get Bibledit-Desktop to recognize the new style.
 
 Then, you have to add the new marker to check_validate_usfm.cpp and any checks that it needs (in at least two places). This should not be necessary, or, perhaps better said, there should be a way that this can all be based on the xml description file for usfm so it is easier to upgrade new markers.
 
+You also have to make sure the marker is in usfmtools.cpp. (Yes, this is all too much and too confusing. It needs to be simplified so there is a one-stop shop for adding USFM codes to the program.) If you go into Styles window, and File | Styles | Edit mode and double click Headings \ rq Inline quotation references, you will see that its information is messed up in the large dialog box. It doesn't say that it has an endmarker.
+
 Now about the \rq marker, I added a check in check_validate_usfm.cpp to make sure that it has an endmarker. That works well. But when I manually added \rq* everywhere it needs to be, it shows up in the formatted text view, as well as the USFM view. So for some reason, Bibledit-Desktop doesn't understand that it is an endmarker.
 
-The solution to this is to first check usfm.xml. It says that rq hasendmarker="yes". And though there are a few of these, one particular translation I examined had only two markers that actually have endmarkers: \qt..\qt* and \rq..\rq*.
+The solution to this is to first check usfm.xml. It says that rq hasendmarker="yes". And though there are a few of these, one particular translation I examined had only two markers that actually have endmarkers: \qt..\qt* and \rq..\rq*. The problem was in Standard.xml2 (from stylesheet.xml) that had rq as a type 3 subtype 3 (paragraph type) instead of a character type 4, inline text.
 
 I realized that I don't know what the type and subtype numbers mean in the stylesheet.xml. type is from enum style.h::StyleType.
