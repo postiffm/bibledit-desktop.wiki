@@ -10,6 +10,16 @@ If you are on Windows and running Linux inside a virtual machine like VMWare or 
 
 Bibledit itself doesn't need this much horsepower. However, the process of developing, compiling, debugging, and moving quickly between windows requires somewhat more horsepower.
 
+# Development Environment
+
+We use KDevelop, VSCode, and CodeBlocks. You can use emacs if you want, but it is a bit dated. :-) 
+
+For KDevelop, we have a project file already in the repository.
+
+For VSCode, visit https://medium.com/@LicHacker/debugging-c-with-vscode-and-gdb-a266eec287e3 to see how to hook up GDB.
+
+For CodeBlocks, I'm not sure what to tell you as of yet.
+
 # Bug Reports
 
 Please include as much information as possible. Include the /tmp/bibledit/bibledit.log file, or a copy-and-paste of the Help | System log window. If you know how to run gdb, do that, and copy and paste a backtrace from it. If you can include the contents of your ~/.bibledit folder (tar -czf bibledit.tar.gz .bibledit) that would be helpful.
