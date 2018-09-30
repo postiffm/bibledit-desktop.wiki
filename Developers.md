@@ -2,6 +2,14 @@
 
 If you are here, then you know that the code is stored on github. Bug and requests should be reported in the "Issues" section.
 
+# System Requirements
+
+If you are going to build, develop, and debug Bibledit-Desktop, you can do so on a Linux computer with 4 GB of RAM and not much hard disk space. That is not ideal, but it works OK. An SSD and 8 GB of RAM would be great.
+
+If you are on Windows and running Linux inside a virtual machine like VMWare or VirtualBox, you should allocate it 6 to 8 GB and have a pretty fast hard drive. At least two processors set aside for it would be good. You only need to give the virtual machine 32 GB of hard drive, and you can do it with somewhat less if you are careful. This means your Windows computer should have at least 16 GB ideally, or 12 GB, to run both Windows and the virtual machine at the same time. 
+
+Bibledit itself doesn't need this much horsepower. However, the process of developing, compiling, debugging, and moving quickly between windows requires somewhat more horsepower.
+
 # Bug Reports
 
 Please include as much information as possible. Include the /tmp/bibledit/bibledit.log file, or a copy-and-paste of the Help | System log window. If you know how to run gdb, do that, and copy and paste a backtrace from it. If you can include the contents of your ~/.bibledit folder (tar -czf bibledit.tar.gz .bibledit) that would be helpful.
