@@ -38,6 +38,9 @@ Here's how to set up your build environment in Ubuntu 16.04 LTS or ArchLinux. I 
 1. cd ~
 1. git clone https://github.com/postiffm/bibledit-desktop.git
 1. bibledit-desktop/linux/buildenvLinux.sh
+1. Note: if you want to build an experimental branch, you first must change branches:
+   git checkout gtk3 or 
+   git checkout webkit2
 
 Doing the Build
 
