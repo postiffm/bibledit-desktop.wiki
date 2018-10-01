@@ -18,6 +18,8 @@ For KDevelop, we have a project file already in the repository.
 
 For CodeBlocks, I'm not sure what to tell you as of yet.
 
+Learn the devhelp program and how to install new documentation packages for it. It is often easier than trolling around in Google or stackoverflow to find what you need.
+
 # Debugging
 
 See linux/DEBUGGING.txt and linux/PROFILING.txt for some tips on debugging in Linux. 
