@@ -16,9 +16,15 @@ We use KDevelop, VSCode, and CodeBlocks. You can use emacs if you want, but it i
 
 For KDevelop, we have a project file already in the repository.
 
-For VSCode, visit https://medium.com/@LicHacker/debugging-c-with-vscode-and-gdb-a266eec287e3 to see how to hook up GDB.
-
 For CodeBlocks, I'm not sure what to tell you as of yet.
+
+# Debugging
+
+See linux/DEBUGGING.txt and linux/PROFILING.txt for some tips on debugging in Linux. 
+
+See windows/DEBUGGING.txt and other files in that directory for tips on development in Windows.
+
+For VSCode, visit https://medium.com/@LicHacker/debugging-c-with-vscode-and-gdb-a266eec287e3 to see how to hook up GDB. This works very well on Ubuntu, for example. However, note that if you are needing to do serious debugging, you will want to get rid of -O2 in the Makefile because that level of compiler optimization makes debugging too confusing. Of course, doing this may get rid of a bug (like an uninitialized variable which is treated differently by the compiler optimizer). That is fairly rare, but be aware of it.
 
 # Bug Reports
 
@@ -48,12 +54,6 @@ Doing the Build
 See https://www.fbcaa.org/bible-resources/bibledit/developers/create-build-windows.
 
 Also, see below for some old instructions on how to build on MinGW, credit to Dan Dennison.
-
-# Debugging
-
-See linux/DEBUGGING.txt and linux/PROFILING.txt for some tips on debugging in Linux. 
-
-See windows/DEBUGGING.txt and other files in that directory for tips on development in Windows.
 
 # Configure source
 ## Introduction
