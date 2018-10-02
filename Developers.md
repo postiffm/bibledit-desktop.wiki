@@ -58,27 +58,27 @@ Doing the Build
 
 This worked on an ARM64 Chromebook, 4 GB RAM. The Linux environment is Debian Stretch.
 
-`git clone https://github.com/postiffm/bibledit-desktop.git`
-`sudo apt install make`
-`sudo apt install gnome-builder`
-`sudo apt-get install gnome-software gnome-packagekit`
-`sudo apt install libxml2-dev`
-`sudo apt install libgtk-3-dev`
-`sudo apt install libgtk-2-dev`
-`sudo apt install libgtk-dev`
-`sudo apt install libgtk2.0-dev`
-`sudo apt install rcs`
-`sudo apt install libsqlite3-dev`
-`sudo apt install libglibmm-2.4-dev`
-`sudo apt install enchant`
-`sudo apt install enchant-dev`
-`sudo apt install libenchant-dev`
-`sudo apt install libgtksourceview2.0-dev`
-`cd bibledit-desktop/`
-`./autogen.sh & ./configure`
-`make -j 1`
-`sudo make install -j1`
-`/usr/bin/bibledit-desktop -debug`
+1. git clone https://github.com/postiffm/bibledit-desktop.git
+1. sudo apt install make
+1. sudo apt install gnome-builder
+1. sudo apt-get install gnome-software gnome-packagekit
+1. sudo apt install libxml2-dev
+1. sudo apt install libgtk-3-dev
+1. sudo apt install libgtk-2-dev
+1. sudo apt install libgtk-dev
+1. sudo apt install libgtk2.0-dev
+1. sudo apt install rcs
+1. sudo apt install libsqlite3-dev
+1. sudo apt install libglibmm-2.4-dev
+1. sudo apt install enchant
+1. sudo apt install enchant-dev
+1. sudo apt install libenchant-dev
+1. sudo apt install libgtksourceview2.0-dev
+1. cd bibledit-desktop/
+1. ./autogen.sh & ./configure
+1. make -j 1
+1. sudo make install -j1
+1. /usr/bin/bibledit-desktop -debug
 
 # Building in Windows
 
