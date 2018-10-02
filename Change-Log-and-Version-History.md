@@ -1,4 +1,4 @@
-# New Keyterms Database BI_NT_Keyterms_rev6.txt
+# New NT Keyterms Version 6
 
 This is available in https://github.com/postiffm/bibledit-desktop/blob/master/BiblesInternational/BI_NT_Keyterms_rev6.txt.
 
