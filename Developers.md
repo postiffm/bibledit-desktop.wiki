@@ -54,6 +54,32 @@ Doing the Build
 1. Run the program from /usr/bin/bibledit-desktop (or ~/bin/bibledit-desktop if you configured as above)
 1. I recommend you lock the icon in Ubuntu launcher.
 
+# Building on a Chromebook
+
+This worked on an ARM64 Chromebook, 4 GB RAM. The Linux environment is Debian Stretch.
+
+`git clone https://github.com/postiffm/bibledit-desktop.git`
+`sudo apt install make`
+`sudo apt install gnome-builder`
+`sudo apt-get install gnome-software gnome-packagekit`
+`sudo apt install libxml2-dev`
+`sudo apt install libgtk-3-dev`
+`sudo apt install libgtk-2-dev`
+`sudo apt install libgtk-dev`
+`sudo apt install libgtk2.0-dev`
+`sudo apt install rcs`
+`sudo apt install libsqlite3-dev`
+`sudo apt install libglibmm-2.4-dev`
+`sudo apt install enchant`
+`sudo apt install enchant-dev`
+`sudo apt install libenchant-dev`
+`sudo apt install libgtksourceview2.0-dev`
+`cd bibledit-desktop/`
+`./autogen.sh & ./configure`
+`make -j 1`
+`sudo make install -j1`
+`/usr/bin/bibledit-desktop -debug`
+
 # Building in Windows
 
 See https://www.fbcaa.org/bible-resources/bibledit/developers/create-build-windows.
