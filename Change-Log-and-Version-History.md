@@ -2,6 +2,8 @@
 
 This is available in https://github.com/postiffm/bibledit-desktop/blob/master/BiblesInternational/BI_NT_Keyterms_rev6.txt.
 
+How to install video: https://www.youtube.com/watch?v=WS-2OYJxjj4
+
 # Version 4.15, Released 5/11/2018
 
 * Add English Majority Text version to the Analysis window
