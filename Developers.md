@@ -56,7 +56,7 @@ Doing the Build
 
 # Building on a Chromebook
 
-This worked on an ARM64 Chromebook, 4 GB RAM. The Linux environment is Debian Stretch.
+This worked on an ARM64 Chromebook, 4 GB RAM. The Linux environment is Debian Stretch. Thanks to J. Wiley for these build instructions.
 
 1. git clone https://github.com/postiffm/bibledit-desktop.git
 1. sudo apt install make
