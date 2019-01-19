@@ -4,6 +4,39 @@ This is available in https://github.com/postiffm/bibledit-desktop/blob/master/Bi
 
 How to install video: https://www.youtube.com/watch?v=WS-2OYJxjj4
 
+# Version 4.16, Released 1/18/2019
+
+* Analysis and concordance now auto-open on program start if opened last session
+* Fix various to-do items concordance and analysis windows
+* Floating window: Optimize the formatting of the title.
+* Fix analysis window focus bug
+* Speed and memory improvements in chapter object for cross-refs, reference Bibles
+* Slight change to Windows desktop icon (give it a more specific name)
+* Fix text replacement for usfm export; more experimental editor work
+* Work on a new experimental editor that is not paragraph-limited
+* Editor windows now get a more informative title
+* Minor adjustment to scrolling in editor window
+* Code cleanup
+* Simplify style management code
+* SBL apparatus fixes.
+* Added apparatus tab to the analysis window. Added code to load apparatus for sblgnt
+* Check for \qs endmarker
+* Revised Bibles International NT key terms database
+* Improvements to USFM->Bibleworks notes converter
+* Jump-To box is a bit smarter
+* Latest Bibles International style file
+* Fix \rq tag: was paragraph style, but really is inline character style
+* Show correct book names in progress windows
+* Support USFM \ili# markers and simple validation; \rq* endmarker.
+* Fix use of wrong and uninitialized variables that caused crashes
+* New cross reference data
+* Do not show reference Bibles that are irrelevant in analysis window.
+* New French translation
+* Improve concordance generation by handling more special delimiters.
+* Print words in boldface in concordance verse-list windows.
+* Fix EMTV conversion script to output simple USFM format.
+* Update windows install script to install EMTV
+
 # Version 4.15, Released 5/11/2018
 
 * Add English Majority Text version to the Analysis window
