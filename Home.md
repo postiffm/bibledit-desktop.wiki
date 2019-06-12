@@ -10,13 +10,13 @@ Bibledit was designed for a purpose: To honor to God by making it easier to give
 
 @LAfricain maintains a ppa repository to make it easy to install on Linux:
 
-sudo add-apt-repository ppa:lafricain79/lafricainenvrac
-sudo apt-get update
-sudo apt install bibledit-desktop
+`sudo add-apt-repository ppa:lafricain79/lafricainenvrac`
+`sudo apt-get update`
+`sudo apt install bibledit-desktop`
 
 ## Installing on Windows
 
-[See this page](https://www.fbcaa.org/bible-resources/bibledit/download/latest-bibledit)
+[See this page.](https://www.fbcaa.org/bible-resources/bibledit/download/latest-bibledit)
 
 ## Features
 * Native USFM text editor, several can be opened at once
