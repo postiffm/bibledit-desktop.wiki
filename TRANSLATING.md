@@ -10,6 +10,7 @@ To translate the interface of Bibledit-Desktop, do the following (example langua
 6. Make sure the filename of the .mo file is bibledit-desktop.mo.
 7. Copy the file into /usr/share/locale/es/LC_MESSAGES. To do this:
 `cd bibledit-desktop/po`
+and 
 `sudo cp es.mo /usr/share/locale/es/LC_MESSAGES/bibledit-desktop.mo`
 8. Test Bibledit-Desktop with this translation. 
 9. Go back to step 4 to fix or improve your translation.
