@@ -13,5 +13,5 @@ To translate the interface of Bibledit-Desktop, do the following (example langua
 and 
 `sudo cp es.mo /usr/share/locale/es/LC_MESSAGES/bibledit-desktop.mo`
 8. Test Bibledit-Desktop with this translation. 
-9. Go back to step 4 to fix or improve your translation.
+9. Go back to step 3 to fix or improve your translation.
 10. Add 'es' in the file po/LINGUAS. This ensures that the proper language files are copied when 'make install' is run
