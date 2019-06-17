@@ -7,11 +7,10 @@ To translate the interface of Bibledit-Desktop, do the following (example langua
 3. Open the file bibledit-desktop/po/es.po with poedit
 4. Make your translations in poedit. This is where all the work is. Save often.
 5. Save your work in poedit. It will automatically create a file called es.mo. (This stands for machine object.)
-6. Make sure the filename of the .mo file is bibledit-desktop.mo.
-7. Copy the file into /usr/share/locale/es/LC_MESSAGES. To do this:
+6. Make sure the filename of the .mo file is bibledit-desktop.mo. You can do this when you copy the .mo file into /usr/share/locale/es/LC_MESSAGES. To do this:
 `cd bibledit-desktop/po`
 and 
 `sudo cp es.mo /usr/share/locale/es/LC_MESSAGES/bibledit-desktop.mo`
-8. Test Bibledit-Desktop with this translation. 
-9. Go back to step 3 to fix or improve your translation.
-10. Add 'es' in the file po/LINGUAS. This ensures that the proper language files are copied when 'make install' is run
+7. Test Bibledit-Desktop with this translation. 
+8. Go back to step 3 to fix or improve your translation.
+9. Add 'es' in the file po/LINGUAS. This ensures that the proper language files are copied when 'make install' is run
