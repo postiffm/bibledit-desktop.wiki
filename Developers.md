@@ -2,6 +2,8 @@
 
 If you are here, then you know that the code is stored on github. Bug and requests should be reported in the "Issues" section.
 
+The main development line is in the master branch. The gtk3 branch contains unstable code in which we are upgrading bibledit from gtk2 and libwebkit1 to gtk3 and webkit2. It is fairly workable. The experimental editor is a current bottleneck that needs work. It is present in both the master and gtk3 branches.
+
 # System Requirements
 
 If you are going to build, develop, and debug Bibledit-Desktop, you can do so on a Linux computer with 4 GB of RAM and not much hard disk space. That is not ideal, but it works OK. An SSD and 8 GB of RAM would be great.
